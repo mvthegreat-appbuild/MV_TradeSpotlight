@@ -1,8 +1,111 @@
 {
- "updated": "2026-11-30T03:37:29.691550+00:00",
+ "updated": "2026-12-01T03:19:36.571901+00:00",
  "days": 10,
- "articles": 11,
+ "articles": 12,
  "picks": [
+  {
+   "stock": "Larsen and Toubro Futures",
+   "cmp": 4212.0,
+   "call": "BUY",
+   "targets": [
+    4350.0,
+    4450.0
+   ],
+   "stop_loss": 4120.0,
+   "period": null,
+   "broker": "Derivatives and Quant Research at ICICI Securities",
+   "date": "2026-11-30",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha, Infosys, TCS, and others on December 1?"
+  },
+  {
+   "stock": "Hindustan Aeronautics Futures",
+   "cmp": 5315.0,
+   "call": "BUY",
+   "targets": [
+    5550.0,
+    5650.0
+   ],
+   "stop_loss": 5180.0,
+   "period": null,
+   "broker": "Derivatives and Quant Research at ICICI Securities",
+   "date": "2026-11-30",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha, Infosys, TCS, and others on December 1?"
+  },
+  {
+   "stock": "Mankind Pharma Futures",
+   "cmp": 2739.5,
+   "call": "BUY",
+   "targets": [
+    2800.0,
+    2840.0
+   ],
+   "stop_loss": 2680.0,
+   "period": "Short term",
+   "broker": "Derivatives and Quant Research at ICICI Securities",
+   "date": "2026-11-30",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha, Infosys, TCS, and others on December 1?"
+  },
+  {
+   "stock": "L&T Technology Services",
+   "cmp": 4418.8,
+   "call": "BUY",
+   "targets": [
+    4600.0,
+    4720.0
+   ],
+   "stop_loss": 4250.0,
+   "period": "Short term",
+   "broker": "Retail Research at Mirae Asset ShareKhan",
+   "date": "2026-11-30",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha, Infosys, TCS, and others on December 1?"
+  },
+  {
+   "stock": "Sobha",
+   "cmp": 1357.0,
+   "call": "BUY",
+   "targets": [
+    1420.0,
+    1450.0
+   ],
+   "stop_loss": 1295.0,
+   "period": null,
+   "broker": "Retail Research at Mirae Asset ShareKhan",
+   "date": "2026-11-30",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha, Infosys, TCS, and others on December 1?"
+  },
+  {
+   "stock": "Infosys",
+   "cmp": 1184.4,
+   "call": "BUY",
+   "targets": [
+    1260.0
+   ],
+   "stop_loss": 1140.0,
+   "period": "Short-term",
+   "broker": "Anand Rathi",
+   "date": "2026-11-30",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha, Infosys, TCS, and others on December 1?"
+  },
+  {
+   "stock": "Tata Consultancy Services",
+   "cmp": 2600.2,
+   "call": "BUY",
+   "targets": [
+    2900.0
+   ],
+   "stop_loss": 2400.0,
+   "period": null,
+   "broker": "Anand Rathi",
+   "date": "2026-11-30",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha, Infosys, TCS, and others on December 1?"
+  },
   {
    "stock": "360 ONE WAM",
    "cmp": 1230.0,
@@ -147,7 +250,7 @@
    "broker": "Spark Capital PWM",
    "date": "2026-11-27",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
-   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life Insurance, and others on November 27? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life... - Moneycontrol.com"
   },
   {
    "stock": "Sportking India",
@@ -161,7 +264,7 @@
    "broker": "Spark Capital PWM",
    "date": "2026-11-27",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
-   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life Insurance, and others on November 27? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life... - Moneycontrol.com"
   },
   {
    "stock": "Poonawalla Fincorp",
@@ -175,7 +278,7 @@
    "broker": "Spark Capital PWM",
    "date": "2026-11-27",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
-   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life Insurance, and others on November 27? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life... - Moneycontrol.com"
   },
   {
    "stock": "Lodha Developers",
@@ -189,21 +292,7 @@
    "broker": "Choice Broking",
    "date": "2026-11-27",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
-   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life Insurance, and others on November 27? - Moneycontrol.com"
-  },
-  {
-   "stock": "Tata Consultancy Services",
-   "cmp": 2640.3,
-   "call": "BUY",
-   "targets": [
-    2900.0
-   ],
-   "stop_loss": 2500.0,
-   "period": null,
-   "broker": "Choice Broking",
-   "date": "2026-11-27",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
-   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life Insurance, and others on November 27? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life... - Moneycontrol.com"
   },
   {
    "stock": "Torrent Pharmaceuticals",
@@ -217,7 +306,7 @@
    "broker": "Choice Broking",
    "date": "2026-11-27",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
-   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life Insurance, and others on November 27? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life... - Moneycontrol.com"
   },
   {
    "stock": "SBI Life Insurance Company",
@@ -231,7 +320,7 @@
    "broker": "Samco Securities",
    "date": "2026-11-27",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
-   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life Insurance, and others on November 27? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life... - Moneycontrol.com"
   },
   {
    "stock": "Swiggy",
@@ -245,7 +334,7 @@
    "broker": "Samco Securities",
    "date": "2026-11-27",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
-   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life Insurance, and others on November 27? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life... - Moneycontrol.com"
   },
   {
    "stock": "Aegis Logistics",
@@ -259,7 +348,7 @@
    "broker": "Samco Securities",
    "date": "2026-11-27",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
-   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life Insurance, and others on November 27? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life... - Moneycontrol.com"
   },
   {
    "stock": "InterGlobe Aviation",
@@ -370,9 +459,9 @@
    "stop_loss": 2070.0,
    "period": null,
    "broker": "Derivatives and Quant Research at ICICI Securities",
-   "date": "2026-11-24",
+   "date": "2026-11-25",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html",
-   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25?"
+   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25? - Moneycontrol.com"
   },
   {
    "stock": "Torrent Pharmaceuticals Futures",
@@ -385,9 +474,9 @@
    "stop_loss": 4690.0,
    "period": "Short-term",
    "broker": "Derivatives and Quant Research at ICICI Securities",
-   "date": "2026-11-24",
+   "date": "2026-11-25",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html",
-   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25?"
+   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25? - Moneycontrol.com"
   },
   {
    "stock": "Bajaj Auto Futures",
@@ -400,9 +489,9 @@
    "stop_loss": 11300.0,
    "period": null,
    "broker": "Derivatives and Quant Research at ICICI Securities",
-   "date": "2026-11-24",
+   "date": "2026-11-25",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html",
-   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25?"
+   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25? - Moneycontrol.com"
   },
   {
    "stock": "Siemens Energy India",
@@ -414,9 +503,9 @@
    "stop_loss": 2850.0,
    "period": "Short-term",
    "broker": "Anand Rathi",
-   "date": "2026-11-24",
+   "date": "2026-11-25",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html",
-   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25?"
+   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25? - Moneycontrol.com"
   },
   {
    "stock": "Brigade Enterprises",
@@ -428,9 +517,9 @@
    "stop_loss": 555.0,
    "period": "Short-term",
    "broker": "Anand Rathi",
-   "date": "2026-11-24",
+   "date": "2026-11-25",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html",
-   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25?"
+   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25? - Moneycontrol.com"
   },
   {
    "stock": "Emami",
@@ -442,9 +531,9 @@
    "stop_loss": 380.0,
    "period": "Short-term",
    "broker": "Anand Rathi",
-   "date": "2026-11-24",
+   "date": "2026-11-25",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html",
-   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25?"
+   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25? - Moneycontrol.com"
   },
   {
    "stock": "Union Bank of India",
@@ -456,9 +545,9 @@
    "stop_loss": 190.0,
    "period": "Long-term",
    "broker": "Research at GEPL Capital",
-   "date": "2026-11-24",
+   "date": "2026-11-25",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html",
-   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25?"
+   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25? - Moneycontrol.com"
   },
   {
    "stock": "Motilal Oswal Financial Services",
@@ -470,9 +559,9 @@
    "stop_loss": 1160.0,
    "period": null,
    "broker": "Research at GEPL Capital",
-   "date": "2026-11-24",
+   "date": "2026-11-25",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html",
-   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25?"
+   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25? - Moneycontrol.com"
   },
   {
    "stock": "Dixon Technologies",
@@ -485,9 +574,9 @@
    "stop_loss": 12900.0,
    "period": null,
    "broker": "Retail Research at Mirae Asset ShareKhan",
-   "date": "2026-11-24",
+   "date": "2026-11-25",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html",
-   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25?"
+   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25? - Moneycontrol.com"
   },
   {
    "stock": "Narayana Hrudayalaya",
@@ -500,9 +589,9 @@
    "stop_loss": 1910.0,
    "period": null,
    "broker": "Retail Research at Mirae Asset ShareKhan",
-   "date": "2026-11-24",
+   "date": "2026-11-25",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html",
-   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25?"
+   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25? - Moneycontrol.com"
   },
   {
    "stock": "Allied Blenders and Distillers",
@@ -515,9 +604,9 @@
    "stop_loss": 779.0,
    "period": null,
    "broker": "Retail Research at Mirae Asset ShareKhan",
-   "date": "2026-11-24",
+   "date": "2026-11-25",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html",
-   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25?"
+   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25? - Moneycontrol.com"
   },
   {
    "stock": "Federal Bank",
@@ -532,7 +621,7 @@
    "broker": "Axis Direct",
    "date": "2026-11-23",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-power-grid-corporation-federal-bank-eih-bajaj-holdings-indian-hotels-and-others-on-november-23-14086788.html",
-   "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian Hotels, and others on November 23? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian... - Moneycontrol.com"
   },
   {
    "stock": "Bajaj Holdings and Investment",
@@ -547,7 +636,7 @@
    "broker": "Axis Direct",
    "date": "2026-11-23",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-power-grid-corporation-federal-bank-eih-bajaj-holdings-indian-hotels-and-others-on-november-23-14086788.html",
-   "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian Hotels, and others on November 23? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian... - Moneycontrol.com"
   },
   {
    "stock": "Power Grid Corporation of India",
@@ -561,7 +650,7 @@
    "broker": "Teji Mandi",
    "date": "2026-11-23",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-power-grid-corporation-federal-bank-eih-bajaj-holdings-indian-hotels-and-others-on-november-23-14086788.html",
-   "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian Hotels, and others on November 23? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian... - Moneycontrol.com"
   },
   {
    "stock": "Coromandel International",
@@ -575,7 +664,7 @@
    "broker": "Teji Mandi",
    "date": "2026-11-23",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-power-grid-corporation-federal-bank-eih-bajaj-holdings-indian-hotels-and-others-on-november-23-14086788.html",
-   "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian Hotels, and others on November 23? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian... - Moneycontrol.com"
   },
   {
    "stock": "Indian Hotels Company",
@@ -589,7 +678,7 @@
    "broker": "Teji Mandi",
    "date": "2026-11-23",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-power-grid-corporation-federal-bank-eih-bajaj-holdings-indian-hotels-and-others-on-november-23-14086788.html",
-   "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian Hotels, and others on November 23? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian... - Moneycontrol.com"
   },
   {
    "stock": "Fortis Healthcare",
@@ -604,7 +693,7 @@
    "broker": "Angel One",
    "date": "2026-11-23",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-power-grid-corporation-federal-bank-eih-bajaj-holdings-indian-hotels-and-others-on-november-23-14086788.html",
-   "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian Hotels, and others on November 23? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian... - Moneycontrol.com"
   },
   {
    "stock": "Bajaj Finserv",
@@ -618,7 +707,7 @@
    "broker": "Angel One",
    "date": "2026-11-23",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-power-grid-corporation-federal-bank-eih-bajaj-holdings-indian-hotels-and-others-on-november-23-14086788.html",
-   "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian Hotels, and others on November 23? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian... - Moneycontrol.com"
   },
   {
    "stock": "Nestle India",
@@ -633,122 +722,7 @@
    "broker": "Angel One",
    "date": "2026-11-23",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-power-grid-corporation-federal-bank-eih-bajaj-holdings-indian-hotels-and-others-on-november-23-14086788.html",
-   "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian Hotels, and others on November 23? - Moneycontrol.com"
-  },
-  {
-   "stock": "TVS Motor Company",
-   "cmp": 4601.4,
-   "call": "BUY",
-   "targets": [
-    5100.0
-   ],
-   "stop_loss": 4360.0,
-   "period": "Long-term",
-   "broker": "Choice Broking",
-   "date": "2026-11-20",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tvs-motor-quess-corp-avenue-supermarts-gujarat-fluorochemicals-pidilite-industries-and-others-on-november-20-14085294.html",
-   "title": "Trade Spotlight: How should you trade TVS Motor, Quess Corp, Avenue Supermarts, Gujarat Fluorochemicals, Pidilite Industries, and others on November 20? - Moneycontrol.com"
-  },
-  {
-   "stock": "Quess Corp",
-   "cmp": 347.2,
-   "call": "BUY",
-   "targets": [
-    390.0
-   ],
-   "stop_loss": 324.0,
-   "period": null,
-   "broker": "Choice Broking",
-   "date": "2026-11-20",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tvs-motor-quess-corp-avenue-supermarts-gujarat-fluorochemicals-pidilite-industries-and-others-on-november-20-14085294.html",
-   "title": "Trade Spotlight: How should you trade TVS Motor, Quess Corp, Avenue Supermarts, Gujarat Fluorochemicals, Pidilite Industries, and others on November 20? - Moneycontrol.com"
-  },
-  {
-   "stock": "Gabriel India",
-   "cmp": 1585.1,
-   "call": "BUY",
-   "targets": [
-    1800.0
-   ],
-   "stop_loss": 1480.0,
-   "period": null,
-   "broker": "Choice Broking",
-   "date": "2026-11-20",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tvs-motor-quess-corp-avenue-supermarts-gujarat-fluorochemicals-pidilite-industries-and-others-on-november-20-14085294.html",
-   "title": "Trade Spotlight: How should you trade TVS Motor, Quess Corp, Avenue Supermarts, Gujarat Fluorochemicals, Pidilite Industries, and others on November 20? - Moneycontrol.com"
-  },
-  {
-   "stock": "Avenue Supermarts",
-   "cmp": 3500.0,
-   "call": "BUY",
-   "targets": [
-    3720.0
-   ],
-   "stop_loss": 3380.0,
-   "period": null,
-   "broker": "Choice Broking",
-   "date": "2026-11-20",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tvs-motor-quess-corp-avenue-supermarts-gujarat-fluorochemicals-pidilite-industries-and-others-on-november-20-14085294.html",
-   "title": "Trade Spotlight: How should you trade TVS Motor, Quess Corp, Avenue Supermarts, Gujarat Fluorochemicals, Pidilite Industries, and others on November 20? - Moneycontrol.com"
-  },
-  {
-   "stock": "Bharat Electronics",
-   "cmp": 404.2,
-   "call": "BUY",
-   "targets": [
-    430.0
-   ],
-   "stop_loss": 387.0,
-   "period": null,
-   "broker": "Choice Broking",
-   "date": "2026-11-20",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tvs-motor-quess-corp-avenue-supermarts-gujarat-fluorochemicals-pidilite-industries-and-others-on-november-20-14085294.html",
-   "title": "Trade Spotlight: How should you trade TVS Motor, Quess Corp, Avenue Supermarts, Gujarat Fluorochemicals, Pidilite Industries, and others on November 20? - Moneycontrol.com"
-  },
-  {
-   "stock": "Indian Railway Finance Corporation",
-   "cmp": 84.26,
-   "call": "BUY",
-   "targets": [
-    88.5,
-    92.0
-   ],
-   "stop_loss": 79.54,
-   "period": null,
-   "broker": "JM Financial Services",
-   "date": "2026-11-20",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tvs-motor-quess-corp-avenue-supermarts-gujarat-fluorochemicals-pidilite-industries-and-others-on-november-20-14085294.html",
-   "title": "Trade Spotlight: How should you trade TVS Motor, Quess Corp, Avenue Supermarts, Gujarat Fluorochemicals, Pidilite Industries, and others on November 20? - Moneycontrol.com"
-  },
-  {
-   "stock": "Pidilite Industries",
-   "cmp": 1580.5,
-   "call": "BUY",
-   "targets": [
-    1698.0,
-    1750.0
-   ],
-   "stop_loss": 1500.0,
-   "period": null,
-   "broker": "JM Financial Services",
-   "date": "2026-11-20",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tvs-motor-quess-corp-avenue-supermarts-gujarat-fluorochemicals-pidilite-industries-and-others-on-november-20-14085294.html",
-   "title": "Trade Spotlight: How should you trade TVS Motor, Quess Corp, Avenue Supermarts, Gujarat Fluorochemicals, Pidilite Industries, and others on November 20? - Moneycontrol.com"
-  },
-  {
-   "stock": "Gujarat Fluorochemicals",
-   "cmp": 4978.6,
-   "call": "BUY",
-   "targets": [
-    5465.0,
-    5640.0
-   ],
-   "stop_loss": 4530.0,
-   "period": null,
-   "broker": "JM Financial Services",
-   "date": "2026-11-20",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tvs-motor-quess-corp-avenue-supermarts-gujarat-fluorochemicals-pidilite-industries-and-others-on-november-20-14085294.html",
-   "title": "Trade Spotlight: How should you trade TVS Motor, Quess Corp, Avenue Supermarts, Gujarat Fluorochemicals, Pidilite Industries, and others on November 20? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian... - Moneycontrol.com"
   }
  ]
 }
