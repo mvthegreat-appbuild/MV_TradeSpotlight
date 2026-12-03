@@ -1,8 +1,134 @@
 {
- "updated": "2026-12-02T04:40:54.719673+00:00",
+ "updated": "2026-12-03T04:45:56.557300+00:00",
  "days": 10,
- "articles": 14,
+ "articles": 15,
  "picks": [
+  {
+   "stock": "L&T Technology Services",
+   "cmp": 4359.4,
+   "call": "BUY",
+   "targets": [
+    4700.0
+   ],
+   "stop_loss": 4100.0,
+   "period": null,
+   "broker": "LKP Securities",
+   "date": "2026-12-02",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
+   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?"
+  },
+  {
+   "stock": "Deepak Fertilisers And Petrochemicals Corporation",
+   "cmp": 1525.0,
+   "call": "BUY",
+   "targets": [
+    1630.0
+   ],
+   "stop_loss": 1475.0,
+   "period": null,
+   "broker": "LKP Securities",
+   "date": "2026-12-02",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
+   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?"
+  },
+  {
+   "stock": "SRF",
+   "cmp": 2612.0,
+   "call": "BUY",
+   "targets": [
+    2750.0
+   ],
+   "stop_loss": 2500.0,
+   "period": "Swing",
+   "broker": "LKP Securities",
+   "date": "2026-12-02",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
+   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?"
+  },
+  {
+   "stock": "Akums Drugs and Pharmaceuticals",
+   "cmp": 802.95,
+   "call": "BUY",
+   "targets": [
+    850.0
+   ],
+   "stop_loss": 780.0,
+   "period": "Long-term",
+   "broker": "SBI Securities",
+   "date": "2026-12-02",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
+   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?"
+  },
+  {
+   "stock": "Honasa Consumer",
+   "cmp": 538.9,
+   "call": "BUY",
+   "targets": [
+    575.0
+   ],
+   "stop_loss": 522.0,
+   "period": null,
+   "broker": "SBI Securities",
+   "date": "2026-12-02",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
+   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?"
+  },
+  {
+   "stock": "Chalet Hotels",
+   "cmp": 883.6,
+   "call": "BUY",
+   "targets": [
+    940.0
+   ],
+   "stop_loss": 855.0,
+   "period": null,
+   "broker": "SBI Securities",
+   "date": "2026-12-02",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
+   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?"
+  },
+  {
+   "stock": "Rubicon Research",
+   "cmp": 1971.9,
+   "call": "BUY",
+   "targets": [
+    2120.0
+   ],
+   "stop_loss": 1880.0,
+   "period": "Swing",
+   "broker": "Research at Jainam",
+   "date": "2026-12-02",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
+   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?"
+  },
+  {
+   "stock": "Sky Gold and Diamonds",
+   "cmp": 950.4,
+   "call": "BUY",
+   "targets": [
+    1070.0
+   ],
+   "stop_loss": 890.0,
+   "period": null,
+   "broker": "Research at Jainam",
+   "date": "2026-12-02",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
+   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?"
+  },
+  {
+   "stock": "Trent",
+   "cmp": 3450.0,
+   "call": "BUY",
+   "targets": [
+    3780.0
+   ],
+   "stop_loss": 3285.0,
+   "period": null,
+   "broker": "Research at Jainam",
+   "date": "2026-12-02",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
+   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?"
+  },
   {
    "stock": "GAIL India",
    "cmp": 190.92,
@@ -113,7 +239,7 @@
     650.0
    ],
    "stop_loss": 590.0,
-   "period": "2 months",
+   "period": null,
    "broker": "Renaissance",
    "date": "2026-12-01",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html",
@@ -160,21 +286,6 @@
    "stop_loss": 2680.0,
    "period": null,
    "broker": "Derivatives and Quant Research at ICICI Securities",
-   "date": "2026-12-01",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html/amp",
-   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com"
-  },
-  {
-   "stock": "L&T Technology Services",
-   "cmp": 4418.8,
-   "call": "BUY",
-   "targets": [
-    4600.0,
-    4720.0
-   ],
-   "stop_loss": 4250.0,
-   "period": "Short term",
-   "broker": "Retail Research at Mirae Asset ShareKhan",
    "date": "2026-12-01",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html/amp",
    "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com"
@@ -367,21 +478,6 @@
    "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and others on November 30? - Moneycontrol.com"
   },
   {
-   "stock": "SRF",
-   "cmp": 2559.5,
-   "call": "BUY",
-   "targets": [
-    2650.0,
-    2720.0
-   ],
-   "stop_loss": 2515.0,
-   "period": "2 months",
-   "broker": "Axis Direct",
-   "date": "2026-11-30",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-360-one-wam-acme-solar-ather-industries-hpcl-angel-one-srf-and-others-on-november-30-14091338.html",
-   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and others on November 30? - Moneycontrol.com"
-  },
-  {
    "stock": "Mahindra and Mahindra",
    "cmp": 3487.5,
    "call": "BUY",
@@ -487,7 +583,7 @@
     1310.0
    ],
    "stop_loss": 1160.0,
-   "period": "2 months",
+   "period": null,
    "broker": "Samco Securities",
    "date": "2026-11-27",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
@@ -604,7 +700,7 @@
    "broker": "Derivatives and Quant Research at ICICI Securities",
    "date": "2026-11-25",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html",
-   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India,... - Moneycontrol.com"
   },
   {
    "stock": "Torrent Pharmaceuticals Futures",
@@ -619,7 +715,7 @@
    "broker": "Derivatives and Quant Research at ICICI Securities",
    "date": "2026-11-25",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html",
-   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India,... - Moneycontrol.com"
   },
   {
    "stock": "Bajaj Auto Futures",
@@ -634,7 +730,7 @@
    "broker": "Derivatives and Quant Research at ICICI Securities",
    "date": "2026-11-25",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html",
-   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India,... - Moneycontrol.com"
   },
   {
    "stock": "Siemens Energy India",
@@ -648,7 +744,7 @@
    "broker": "Anand Rathi",
    "date": "2026-11-25",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html",
-   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India,... - Moneycontrol.com"
   },
   {
    "stock": "Brigade Enterprises",
@@ -662,7 +758,7 @@
    "broker": "Anand Rathi",
    "date": "2026-11-25",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html",
-   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India,... - Moneycontrol.com"
   },
   {
    "stock": "Emami",
@@ -676,7 +772,7 @@
    "broker": "Anand Rathi",
    "date": "2026-11-25",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html",
-   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India,... - Moneycontrol.com"
   },
   {
    "stock": "Union Bank of India",
@@ -690,7 +786,7 @@
    "broker": "Research at GEPL Capital",
    "date": "2026-11-25",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html",
-   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India,... - Moneycontrol.com"
   },
   {
    "stock": "Motilal Oswal Financial Services",
@@ -704,7 +800,7 @@
    "broker": "Research at GEPL Capital",
    "date": "2026-11-25",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html",
-   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India,... - Moneycontrol.com"
   },
   {
    "stock": "Dixon Technologies",
@@ -719,7 +815,7 @@
    "broker": "Retail Research at Mirae Asset ShareKhan",
    "date": "2026-11-25",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html",
-   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India,... - Moneycontrol.com"
   },
   {
    "stock": "Narayana Hrudayalaya",
@@ -734,7 +830,7 @@
    "broker": "Retail Research at Mirae Asset ShareKhan",
    "date": "2026-11-25",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html",
-   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India,... - Moneycontrol.com"
   },
   {
    "stock": "Allied Blenders and Distillers",
@@ -745,11 +841,11 @@
     855.0
    ],
    "stop_loss": 779.0,
-   "period": "2 months",
+   "period": null,
    "broker": "Retail Research at Mirae Asset ShareKhan",
    "date": "2026-11-25",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html",
-   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India, Motilal Oswal, and others on November 25? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India,... - Moneycontrol.com"
   },
   {
    "stock": "Federal Bank",
@@ -861,7 +957,7 @@
     1420.0
    ],
    "stop_loss": 1240.0,
-   "period": "2 months",
+   "period": null,
    "broker": "Angel One",
    "date": "2026-11-23",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-power-grid-corporation-federal-bank-eih-bajaj-holdings-indian-hotels-and-others-on-november-23-14086788.html",
