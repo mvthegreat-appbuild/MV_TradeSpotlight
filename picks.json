@@ -1,8 +1,137 @@
 {
- "updated": "2026-12-03T04:45:56.557300+00:00",
+ "updated": "2026-12-04T03:55:17.472724+00:00",
  "days": 10,
- "articles": 15,
+ "articles": 16,
  "picks": [
+  {
+   "stock": "Bharat Dynamics",
+   "cmp": 1133.0,
+   "call": "BUY",
+   "targets": [
+    1222.0,
+    1280.0
+   ],
+   "stop_loss": 1070.0,
+   "period": "Medium-term",
+   "broker": "JM Financial Services",
+   "date": "2026-12-03",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?"
+  },
+  {
+   "stock": "Canara Bank",
+   "cmp": 128.38,
+   "call": "BUY",
+   "targets": [
+    136.5,
+    140.0
+   ],
+   "stop_loss": 123.29,
+   "period": "Long-term",
+   "broker": "JM Financial Services",
+   "date": "2026-12-03",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?"
+  },
+  {
+   "stock": "Fractal Analytics",
+   "cmp": 824.3,
+   "call": "BUY",
+   "targets": [
+    892.0,
+    900.0
+   ],
+   "stop_loss": 779.0,
+   "period": null,
+   "broker": "JM Financial Services",
+   "date": "2026-12-03",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?"
+  },
+  {
+   "stock": "Jyoti CNC Automation",
+   "cmp": 1122.3,
+   "call": "BUY",
+   "targets": [
+    1380.0
+   ],
+   "stop_loss": 998.0,
+   "period": null,
+   "broker": "Spark PWM",
+   "date": "2026-12-03",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?"
+  },
+  {
+   "stock": "Kajaria Ceramics",
+   "cmp": 1249.1,
+   "call": "BUY",
+   "targets": [
+    1480.0
+   ],
+   "stop_loss": null,
+   "period": null,
+   "broker": "Spark PWM",
+   "date": "2026-12-03",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?"
+  },
+  {
+   "stock": "Uno Minda",
+   "cmp": 1430.0,
+   "call": "BUY",
+   "targets": [
+    1530.0
+   ],
+   "stop_loss": 1350.0,
+   "period": null,
+   "broker": "Spark PWM",
+   "date": "2026-12-03",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?"
+  },
+  {
+   "stock": "Deepak Nitrite",
+   "cmp": 1593.7,
+   "call": "BUY",
+   "targets": [
+    1700.0
+   ],
+   "stop_loss": 1530.0,
+   "period": null,
+   "broker": "Samco Securities",
+   "date": "2026-12-03",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?"
+  },
+  {
+   "stock": "Mazagon Dock Shipbuilders",
+   "cmp": 1946.0,
+   "call": "BUY",
+   "targets": [
+    2040.0
+   ],
+   "stop_loss": 1880.0,
+   "period": null,
+   "broker": "Samco Securities",
+   "date": "2026-12-03",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?"
+  },
+  {
+   "stock": "Honasa Consumer",
+   "cmp": 548.0,
+   "call": "BUY",
+   "targets": [
+    590.0
+   ],
+   "stop_loss": 525.0,
+   "period": null,
+   "broker": "Samco Securities",
+   "date": "2026-12-03",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?"
+  },
   {
    "stock": "L&T Technology Services",
    "cmp": 4359.4,
@@ -54,20 +183,6 @@
    ],
    "stop_loss": 780.0,
    "period": "Long-term",
-   "broker": "SBI Securities",
-   "date": "2026-12-02",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
-   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?"
-  },
-  {
-   "stock": "Honasa Consumer",
-   "cmp": 538.9,
-   "call": "BUY",
-   "targets": [
-    575.0
-   ],
-   "stop_loss": 522.0,
-   "period": null,
    "broker": "SBI Securities",
    "date": "2026-12-02",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
@@ -373,7 +488,7 @@
    "broker": "Angel One",
    "date": "2026-11-30",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-360-one-wam-acme-solar-ather-industries-hpcl-angel-one-srf-and-others-on-november-30-14091338.html",
-   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and others on November 30? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and... - Moneycontrol.com"
   },
   {
    "stock": "Affle 3i",
@@ -388,7 +503,7 @@
    "broker": "Angel One",
    "date": "2026-11-30",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-360-one-wam-acme-solar-ather-industries-hpcl-angel-one-srf-and-others-on-november-30-14091338.html",
-   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and others on November 30? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and... - Moneycontrol.com"
   },
   {
    "stock": "Zen Technologies",
@@ -403,7 +518,7 @@
    "broker": "Angel One",
    "date": "2026-11-30",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-360-one-wam-acme-solar-ather-industries-hpcl-angel-one-srf-and-others-on-november-30-14091338.html",
-   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and others on November 30? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and... - Moneycontrol.com"
   },
   {
    "stock": "ACME Solar Holdings",
@@ -417,7 +532,7 @@
    "broker": "Teji Mandi",
    "date": "2026-11-30",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-360-one-wam-acme-solar-ather-industries-hpcl-angel-one-srf-and-others-on-november-30-14091338.html",
-   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and others on November 30? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and... - Moneycontrol.com"
   },
   {
    "stock": "Ather Industries",
@@ -431,7 +546,7 @@
    "broker": "Teji Mandi",
    "date": "2026-11-30",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-360-one-wam-acme-solar-ather-industries-hpcl-angel-one-srf-and-others-on-november-30-14091338.html",
-   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and others on November 30? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and... - Moneycontrol.com"
   },
   {
    "stock": "Hindustan Petroleum Corporation",
@@ -445,7 +560,7 @@
    "broker": "Teji Mandi",
    "date": "2026-11-30",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-360-one-wam-acme-solar-ather-industries-hpcl-angel-one-srf-and-others-on-november-30-14091338.html",
-   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and others on November 30? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and... - Moneycontrol.com"
   },
   {
    "stock": "Angel One",
@@ -460,7 +575,7 @@
    "broker": "Axis Direct",
    "date": "2026-11-30",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-360-one-wam-acme-solar-ather-industries-hpcl-angel-one-srf-and-others-on-november-30-14091338.html",
-   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and others on November 30? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and... - Moneycontrol.com"
   },
   {
    "stock": "KFin Technologies",
@@ -475,7 +590,7 @@
    "broker": "Axis Direct",
    "date": "2026-11-30",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-360-one-wam-acme-solar-ather-industries-hpcl-angel-one-srf-and-others-on-november-30-14091338.html",
-   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and others on November 30? - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and... - Moneycontrol.com"
   },
   {
    "stock": "Mahindra and Mahindra",
@@ -846,122 +961,6 @@
    "date": "2026-11-25",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coforge-torrent-pharma-siemens-energy-union-bank-of-india-motilal-oswal-and-others-on-november-25-14088338.html",
    "title": "Trade Spotlight: How should you trade Coforge, Torrent Pharma, Siemens Energy, Union Bank of India,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Federal Bank",
-   "cmp": 373.5,
-   "call": "BUY",
-   "targets": [
-    385.0,
-    400.0
-   ],
-   "stop_loss": 361.0,
-   "period": null,
-   "broker": "Axis Direct",
-   "date": "2026-11-23",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-power-grid-corporation-federal-bank-eih-bajaj-holdings-indian-hotels-and-others-on-november-23-14086788.html",
-   "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian... - Moneycontrol.com"
-  },
-  {
-   "stock": "Bajaj Holdings and Investment",
-   "cmp": 11669.0,
-   "call": "BUY",
-   "targets": [
-    12000.0,
-    12500.0
-   ],
-   "stop_loss": 11400.0,
-   "period": null,
-   "broker": "Axis Direct",
-   "date": "2026-11-23",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-power-grid-corporation-federal-bank-eih-bajaj-holdings-indian-hotels-and-others-on-november-23-14086788.html",
-   "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian... - Moneycontrol.com"
-  },
-  {
-   "stock": "Power Grid Corporation of India",
-   "cmp": 269.0,
-   "call": "BUY",
-   "targets": [
-    285.0
-   ],
-   "stop_loss": 262.0,
-   "period": null,
-   "broker": "Teji Mandi",
-   "date": "2026-11-23",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-power-grid-corporation-federal-bank-eih-bajaj-holdings-indian-hotels-and-others-on-november-23-14086788.html",
-   "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian... - Moneycontrol.com"
-  },
-  {
-   "stock": "Coromandel International",
-   "cmp": 1996.0,
-   "call": "BUY",
-   "targets": [
-    2077.0
-   ],
-   "stop_loss": 1960.0,
-   "period": null,
-   "broker": "Teji Mandi",
-   "date": "2026-11-23",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-power-grid-corporation-federal-bank-eih-bajaj-holdings-indian-hotels-and-others-on-november-23-14086788.html",
-   "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian... - Moneycontrol.com"
-  },
-  {
-   "stock": "Indian Hotels Company",
-   "cmp": 912.0,
-   "call": "BUY",
-   "targets": [
-    945.0
-   ],
-   "stop_loss": 890.0,
-   "period": "10 trading sessions",
-   "broker": "Teji Mandi",
-   "date": "2026-11-23",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-power-grid-corporation-federal-bank-eih-bajaj-holdings-indian-hotels-and-others-on-november-23-14086788.html",
-   "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian... - Moneycontrol.com"
-  },
-  {
-   "stock": "Fortis Healthcare",
-   "cmp": 825.0,
-   "call": "BUY",
-   "targets": [
-    900.0,
-    925.0
-   ],
-   "stop_loss": 760.0,
-   "period": null,
-   "broker": "Angel One",
-   "date": "2026-11-23",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-power-grid-corporation-federal-bank-eih-bajaj-holdings-indian-hotels-and-others-on-november-23-14086788.html",
-   "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian... - Moneycontrol.com"
-  },
-  {
-   "stock": "Bajaj Finserv",
-   "cmp": 1892.0,
-   "call": "BUY",
-   "targets": [
-    2000.0
-   ],
-   "stop_loss": 1810.0,
-   "period": null,
-   "broker": "Angel One",
-   "date": "2026-11-23",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-power-grid-corporation-federal-bank-eih-bajaj-holdings-indian-hotels-and-others-on-november-23-14086788.html",
-   "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian... - Moneycontrol.com"
-  },
-  {
-   "stock": "Nestle India",
-   "cmp": 1325.0,
-   "call": "BUY",
-   "targets": [
-    1400.0,
-    1420.0
-   ],
-   "stop_loss": 1240.0,
-   "period": null,
-   "broker": "Angel One",
-   "date": "2026-11-23",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-power-grid-corporation-federal-bank-eih-bajaj-holdings-indian-hotels-and-others-on-november-23-14086788.html",
-   "title": "Trade Spotlight: How should you trade Power Grid Corporation, Federal Bank, EIH, Bajaj Holdings, Indian... - Moneycontrol.com"
   }
  ]
 }
