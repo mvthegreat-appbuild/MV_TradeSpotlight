@@ -1,22 +1,123 @@
 {
- "updated": "2026-12-06T03:26:38.087276+00:00",
+ "updated": "2026-12-07T03:34:39.286848+00:00",
  "days": 10,
  "articles": 13,
  "picks": [
   {
    "stock": "Bharat Dynamics",
-   "cmp": 1133.0,
+   "cmp": 1130.7,
    "call": "BUY",
    "targets": [
-    1222.0,
+    1240.0,
     1280.0
    ],
-   "stop_loss": 1070.0,
-   "period": "Medium-term",
-   "broker": "JM Financial Services",
-   "date": "2026-12-03",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?"
+   "stop_loss": 1040.0,
+   "period": null,
+   "broker": "Angel One",
+   "date": "2026-12-06",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?"
+  },
+  {
+   "stock": "Cohance Lifesciences",
+   "cmp": 515.6,
+   "call": "BUY",
+   "targets": [
+    600.0
+   ],
+   "stop_loss": 450.0,
+   "period": null,
+   "broker": "Angel One",
+   "date": "2026-12-06",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?"
+  },
+  {
+   "stock": "Zensar Technologies",
+   "cmp": 558.45,
+   "call": "BUY",
+   "targets": [
+    620.0,
+    645.0
+   ],
+   "stop_loss": 500.0,
+   "period": "Swing",
+   "broker": "Angel One",
+   "date": "2026-12-06",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?"
+  },
+  {
+   "stock": "Cipla",
+   "cmp": 1470.0,
+   "call": "BUY",
+   "targets": [
+    1539.0
+   ],
+   "stop_loss": 1448.0,
+   "period": null,
+   "broker": "Teji Mandi",
+   "date": "2026-12-06",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?"
+  },
+  {
+   "stock": "Godrej Consumer Products",
+   "cmp": 935.85,
+   "call": "BUY",
+   "targets": [
+    1005.0
+   ],
+   "stop_loss": 916.0,
+   "period": null,
+   "broker": "Teji Mandi",
+   "date": "2026-12-06",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?"
+  },
+  {
+   "stock": "Tata Motors Commercial Vehicles",
+   "cmp": 433.55,
+   "call": "BUY",
+   "targets": [
+    465.0
+   ],
+   "stop_loss": 420.0,
+   "period": null,
+   "broker": "Teji Mandi",
+   "date": "2026-12-06",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?"
+  },
+  {
+   "stock": "Petronet LNG",
+   "cmp": 345.0,
+   "call": "BUY",
+   "targets": [
+    360.0,
+    370.0
+   ],
+   "stop_loss": 335.0,
+   "period": null,
+   "broker": "Axis Direct",
+   "date": "2026-12-06",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?"
+  },
+  {
+   "stock": "Star Health and Allied Insurance Company",
+   "cmp": 589.0,
+   "call": "BUY",
+   "targets": [
+    610.0,
+    635.0
+   ],
+   "stop_loss": 560.0,
+   "period": null,
+   "broker": "Axis Direct",
+   "date": "2026-12-06",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?"
   },
   {
    "stock": "Canara Bank",
@@ -703,104 +804,6 @@
    "date": "2026-11-27",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
    "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life... - Moneycontrol.com"
-  },
-  {
-   "stock": "InterGlobe Aviation",
-   "cmp": 5720.0,
-   "call": "BUY",
-   "targets": [
-    6000.0
-   ],
-   "stop_loss": 5550.0,
-   "period": "Swing",
-   "broker": "LKP Securities",
-   "date": "2026-11-26",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-hero-motocorp-interglobe-aviation-eternal-belrise-industries-endurance-technologies-and-others-on-november-26-14089244.html",
-   "title": "Trade Spotlight: How should you trade Hero MotoCorp, InterGlobe Aviation, Eternal, Belrise Industries,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Hero MotoCorp",
-   "cmp": 5751.5,
-   "call": "BUY",
-   "targets": [
-    6200.0
-   ],
-   "stop_loss": 5580.0,
-   "period": null,
-   "broker": "LKP Securities",
-   "date": "2026-11-26",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-hero-motocorp-interglobe-aviation-eternal-belrise-industries-endurance-technologies-and-others-on-november-26-14089244.html",
-   "title": "Trade Spotlight: How should you trade Hero MotoCorp, InterGlobe Aviation, Eternal, Belrise Industries,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Eternal",
-   "cmp": 371.7,
-   "call": "BUY",
-   "targets": [
-    393.0
-   ],
-   "stop_loss": 352.0,
-   "period": null,
-   "broker": "LKP Securities",
-   "date": "2026-11-26",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-hero-motocorp-interglobe-aviation-eternal-belrise-industries-endurance-technologies-and-others-on-november-26-14089244.html",
-   "title": "Trade Spotlight: How should you trade Hero MotoCorp, InterGlobe Aviation, Eternal, Belrise Industries,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Belrise Industries",
-   "cmp": 241.68,
-   "call": "BUY",
-   "targets": [
-    262.0
-   ],
-   "stop_loss": 232.0,
-   "period": "Short-term",
-   "broker": "SBI Securities",
-   "date": "2026-11-26",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-hero-motocorp-interglobe-aviation-eternal-belrise-industries-endurance-technologies-and-others-on-november-26-14089244.html",
-   "title": "Trade Spotlight: How should you trade Hero MotoCorp, InterGlobe Aviation, Eternal, Belrise Industries,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Endurance Technologies",
-   "cmp": 2642.2,
-   "call": "BUY",
-   "targets": [
-    2780.0
-   ],
-   "stop_loss": 2530.0,
-   "period": "Swing",
-   "broker": "Research at Jainam",
-   "date": "2026-11-26",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-hero-motocorp-interglobe-aviation-eternal-belrise-industries-endurance-technologies-and-others-on-november-26-14089244.html",
-   "title": "Trade Spotlight: How should you trade Hero MotoCorp, InterGlobe Aviation, Eternal, Belrise Industries,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Welspun Living",
-   "cmp": 276.55,
-   "call": "BUY",
-   "targets": [
-    300.0
-   ],
-   "stop_loss": 258.0,
-   "period": null,
-   "broker": "Research at Jainam",
-   "date": "2026-11-26",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-hero-motocorp-interglobe-aviation-eternal-belrise-industries-endurance-technologies-and-others-on-november-26-14089244.html",
-   "title": "Trade Spotlight: How should you trade Hero MotoCorp, InterGlobe Aviation, Eternal, Belrise Industries,... - Moneycontrol.com"
-  },
-  {
-   "stock": "EIH",
-   "cmp": 340.25,
-   "call": "BUY",
-   "targets": [
-    360.0
-   ],
-   "stop_loss": 325.0,
-   "period": "Swing",
-   "broker": "Research at Jainam",
-   "date": "2026-11-26",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-hero-motocorp-interglobe-aviation-eternal-belrise-industries-endurance-technologies-and-others-on-november-26-14089244.html",
-   "title": "Trade Spotlight: How should you trade Hero MotoCorp, InterGlobe Aviation, Eternal, Belrise Industries,... - Moneycontrol.com"
   }
  ]
 }
