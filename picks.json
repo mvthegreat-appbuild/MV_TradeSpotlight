@@ -1,8 +1,153 @@
 {
- "updated": "2026-12-07T03:34:39.286848+00:00",
+ "updated": "2026-12-08T03:33:59.770874+00:00",
  "days": 10,
  "articles": 13,
  "picks": [
+  {
+   "stock": "Wipro Futures",
+   "cmp": 202.69,
+   "call": "BUY",
+   "targets": [
+    215.0,
+    220.0
+   ],
+   "stop_loss": 192.0,
+   "period": "Swing",
+   "broker": "Derivatives and Quant Research at ICICI Securities",
+   "date": "2026-12-07",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-punjab-national-bank-wipro-pennar-industries-tata-elxsi-groww-and-others-on-december-8-14098370.html",
+   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww, and others on December 8?"
+  },
+  {
+   "stock": "Punjab National Bank Futures",
+   "cmp": 152.31,
+   "call": "BUY",
+   "targets": [
+    170.0,
+    180.0
+   ],
+   "stop_loss": 144.0,
+   "period": "Short-term",
+   "broker": "Derivatives and Quant Research at ICICI Securities",
+   "date": "2026-12-07",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-punjab-national-bank-wipro-pennar-industries-tata-elxsi-groww-and-others-on-december-8-14098370.html",
+   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww, and others on December 8?"
+  },
+  {
+   "stock": "Varun Beverages Futures",
+   "cmp": 435.4,
+   "call": "BUY",
+   "targets": [
+    470.0,
+    485.0
+   ],
+   "stop_loss": 415.0,
+   "period": null,
+   "broker": "Derivatives and Quant Research at ICICI Securities",
+   "date": "2026-12-07",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-punjab-national-bank-wipro-pennar-industries-tata-elxsi-groww-and-others-on-december-8-14098370.html",
+   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww, and others on December 8?"
+  },
+  {
+   "stock": "Pennar Industries",
+   "cmp": 174.5,
+   "call": "BUY",
+   "targets": [
+    190.0
+   ],
+   "stop_loss": 165.0,
+   "period": null,
+   "broker": "Anand Rathi",
+   "date": "2026-12-07",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-punjab-national-bank-wipro-pennar-industries-tata-elxsi-groww-and-others-on-december-8-14098370.html",
+   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww, and others on December 8?"
+  },
+  {
+   "stock": "Waaree Energies",
+   "cmp": 2344.0,
+   "call": "BUY",
+   "targets": [
+    2650.0
+   ],
+   "stop_loss": 2150.0,
+   "period": null,
+   "broker": "Anand Rathi",
+   "date": "2026-12-07",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-punjab-national-bank-wipro-pennar-industries-tata-elxsi-groww-and-others-on-december-8-14098370.html",
+   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww, and others on December 8?"
+  },
+  {
+   "stock": "Tata Elxsi",
+   "cmp": 4071.0,
+   "call": "BUY",
+   "targets": [
+    4550.0
+   ],
+   "stop_loss": 3750.0,
+   "period": null,
+   "broker": "Anand Rathi",
+   "date": "2026-12-07",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-punjab-national-bank-wipro-pennar-industries-tata-elxsi-groww-and-others-on-december-8-14098370.html",
+   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww, and others on December 8?"
+  },
+  {
+   "stock": "Billionbrains Garage Ventures (Groww)",
+   "cmp": 236.34,
+   "call": "BUY",
+   "targets": [
+    265.0
+   ],
+   "stop_loss": 215.0,
+   "period": null,
+   "broker": "Research at GEPL Capital",
+   "date": "2026-12-07",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-punjab-national-bank-wipro-pennar-industries-tata-elxsi-groww-and-others-on-december-8-14098370.html",
+   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww, and others on December 8?"
+  },
+  {
+   "stock": "Mankind Pharma",
+   "cmp": 2750.0,
+   "call": "BUY",
+   "targets": [
+    2975.0
+   ],
+   "stop_loss": 2630.0,
+   "period": null,
+   "broker": "Research at GEPL Capital",
+   "date": "2026-12-07",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-punjab-national-bank-wipro-pennar-industries-tata-elxsi-groww-and-others-on-december-8-14098370.html",
+   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww, and others on December 8?"
+  },
+  {
+   "stock": "Dr Reddy's Laboratories",
+   "cmp": 1437.0,
+   "call": "BUY",
+   "targets": [
+    1495.0,
+    1530.0
+   ],
+   "stop_loss": 1395.0,
+   "period": null,
+   "broker": "Retail Research at Mirae Asset ShareKhan",
+   "date": "2026-12-07",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-punjab-national-bank-wipro-pennar-industries-tata-elxsi-groww-and-others-on-december-8-14098370.html",
+   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww, and others on December 8?"
+  },
+  {
+   "stock": "Infosys",
+   "cmp": 1221.9,
+   "call": "BUY",
+   "targets": [
+    1280.0,
+    1305.0
+   ],
+   "stop_loss": 1180.0,
+   "period": "Medium-term",
+   "broker": "Retail Research at Mirae Asset ShareKhan",
+   "date": "2026-12-07",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-punjab-national-bank-wipro-pennar-industries-tata-elxsi-groww-and-others-on-december-8-14098370.html",
+   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww, and others on December 8?"
+  },
   {
    "stock": "Bharat Dynamics",
    "cmp": 1130.7,
@@ -113,7 +258,7 @@
     635.0
    ],
    "stop_loss": 560.0,
-   "period": null,
+   "period": "Swing",
    "broker": "Axis Direct",
    "date": "2026-12-06",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
@@ -130,9 +275,9 @@
    "stop_loss": 123.29,
    "period": "Long-term",
    "broker": "JM Financial Services",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?"
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics,... - Moneycontrol.com"
   },
   {
    "stock": "Fractal Analytics",
@@ -145,9 +290,9 @@
    "stop_loss": 779.0,
    "period": null,
    "broker": "JM Financial Services",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?"
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics,... - Moneycontrol.com"
   },
   {
    "stock": "Jyoti CNC Automation",
@@ -159,9 +304,9 @@
    "stop_loss": 998.0,
    "period": null,
    "broker": "Spark PWM",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?"
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics,... - Moneycontrol.com"
   },
   {
    "stock": "Kajaria Ceramics",
@@ -173,9 +318,9 @@
    "stop_loss": null,
    "period": null,
    "broker": "Spark PWM",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?"
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics,... - Moneycontrol.com"
   },
   {
    "stock": "Uno Minda",
@@ -187,9 +332,9 @@
    "stop_loss": 1350.0,
    "period": null,
    "broker": "Spark PWM",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?"
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics,... - Moneycontrol.com"
   },
   {
    "stock": "Deepak Nitrite",
@@ -201,9 +346,9 @@
    "stop_loss": 1530.0,
    "period": null,
    "broker": "Samco Securities",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?"
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics,... - Moneycontrol.com"
   },
   {
    "stock": "Mazagon Dock Shipbuilders",
@@ -215,9 +360,9 @@
    "stop_loss": 1880.0,
    "period": null,
    "broker": "Samco Securities",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?"
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics,... - Moneycontrol.com"
   },
   {
    "stock": "Honasa Consumer",
@@ -227,11 +372,11 @@
     590.0
    ],
    "stop_loss": 525.0,
-   "period": null,
+   "period": "Swing",
    "broker": "Samco Securities",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?"
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics,... - Moneycontrol.com"
   },
   {
    "stock": "L&T Technology Services",
@@ -243,9 +388,9 @@
    "stop_loss": 4100.0,
    "period": null,
    "broker": "LKP Securities",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
-   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?"
+   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet... - Moneycontrol.com"
   },
   {
    "stock": "Deepak Fertilisers And Petrochemicals Corporation",
@@ -257,9 +402,9 @@
    "stop_loss": 1475.0,
    "period": null,
    "broker": "LKP Securities",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
-   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?"
+   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet... - Moneycontrol.com"
   },
   {
    "stock": "SRF",
@@ -271,9 +416,9 @@
    "stop_loss": 2500.0,
    "period": "Swing",
    "broker": "LKP Securities",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
-   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?"
+   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet... - Moneycontrol.com"
   },
   {
    "stock": "Akums Drugs and Pharmaceuticals",
@@ -285,9 +430,9 @@
    "stop_loss": 780.0,
    "period": "Long-term",
    "broker": "SBI Securities",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
-   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?"
+   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet... - Moneycontrol.com"
   },
   {
    "stock": "Chalet Hotels",
@@ -299,9 +444,9 @@
    "stop_loss": 855.0,
    "period": null,
    "broker": "SBI Securities",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
-   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?"
+   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet... - Moneycontrol.com"
   },
   {
    "stock": "Rubicon Research",
@@ -313,9 +458,9 @@
    "stop_loss": 1880.0,
    "period": "Swing",
    "broker": "Research at Jainam",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
-   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?"
+   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet... - Moneycontrol.com"
   },
   {
    "stock": "Sky Gold and Diamonds",
@@ -327,9 +472,9 @@
    "stop_loss": 890.0,
    "period": null,
    "broker": "Research at Jainam",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
-   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?"
+   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet... - Moneycontrol.com"
   },
   {
    "stock": "Trent",
@@ -339,11 +484,11 @@
     3780.0
    ],
    "stop_loss": 3285.0,
-   "period": null,
+   "period": "Swing",
    "broker": "Research at Jainam",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
-   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?"
+   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet... - Moneycontrol.com"
   },
   {
    "stock": "GAIL India",
@@ -455,7 +600,7 @@
     650.0
    ],
    "stop_loss": 590.0,
-   "period": null,
+   "period": "Swing",
    "broker": "Renaissance",
    "date": "2026-12-02",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html",
@@ -502,20 +647,6 @@
    "stop_loss": 2680.0,
    "period": null,
    "broker": "Derivatives and Quant Research at ICICI Securities",
-   "date": "2026-12-01",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
-   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Infosys",
-   "cmp": 1184.4,
-   "call": "BUY",
-   "targets": [
-    1260.0
-   ],
-   "stop_loss": 1140.0,
-   "period": "Short-term",
-   "broker": "Anand Rathi",
    "date": "2026-12-01",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
    "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com"
@@ -570,7 +701,7 @@
     540.0
    ],
    "stop_loss": 445.0,
-   "period": null,
+   "period": "Swing",
    "broker": "Research at GEPL Capital",
    "date": "2026-12-01",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
@@ -692,118 +823,6 @@
    "date": "2026-11-30",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-360-one-wam-acme-solar-ather-industries-hpcl-angel-one-srf-and-others-on-november-30-14091338.html",
    "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and... - Moneycontrol.com"
-  },
-  {
-   "stock": "Mahindra and Mahindra",
-   "cmp": 3487.5,
-   "call": "BUY",
-   "targets": [
-    4000.0
-   ],
-   "stop_loss": 3200.0,
-   "period": "Positional",
-   "broker": "Spark Capital PWM",
-   "date": "2026-11-27",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
-   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life... - Moneycontrol.com"
-  },
-  {
-   "stock": "Sportking India",
-   "cmp": 230.78,
-   "call": "BUY",
-   "targets": [
-    270.0
-   ],
-   "stop_loss": 215.0,
-   "period": null,
-   "broker": "Spark Capital PWM",
-   "date": "2026-11-27",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
-   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life... - Moneycontrol.com"
-  },
-  {
-   "stock": "Poonawalla Fincorp",
-   "cmp": 508.6,
-   "call": "BUY",
-   "targets": [
-    580.0
-   ],
-   "stop_loss": 480.0,
-   "period": null,
-   "broker": "Spark Capital PWM",
-   "date": "2026-11-27",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
-   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life... - Moneycontrol.com"
-  },
-  {
-   "stock": "Lodha Developers",
-   "cmp": 1261.2,
-   "call": "BUY",
-   "targets": [
-    1400.0
-   ],
-   "stop_loss": 1195.0,
-   "period": null,
-   "broker": "Choice Broking",
-   "date": "2026-11-27",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
-   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life... - Moneycontrol.com"
-  },
-  {
-   "stock": "Torrent Pharmaceuticals",
-   "cmp": 5019.0,
-   "call": "BUY",
-   "targets": [
-    5500.0
-   ],
-   "stop_loss": 4770.0,
-   "period": null,
-   "broker": "Choice Broking",
-   "date": "2026-11-27",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
-   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life... - Moneycontrol.com"
-  },
-  {
-   "stock": "SBI Life Insurance Company",
-   "cmp": 1842.3,
-   "call": "BUY",
-   "targets": [
-    1920.0
-   ],
-   "stop_loss": 1780.0,
-   "period": null,
-   "broker": "Samco Securities",
-   "date": "2026-11-27",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
-   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life... - Moneycontrol.com"
-  },
-  {
-   "stock": "Swiggy",
-   "cmp": 182.93,
-   "call": "BUY",
-   "targets": [
-    198.0
-   ],
-   "stop_loss": 173.0,
-   "period": null,
-   "broker": "Samco Securities",
-   "date": "2026-11-27",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
-   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life... - Moneycontrol.com"
-  },
-  {
-   "stock": "Aegis Logistics",
-   "cmp": 1211.2,
-   "call": "BUY",
-   "targets": [
-    1310.0
-   ],
-   "stop_loss": 1160.0,
-   "period": null,
-   "broker": "Samco Securities",
-   "date": "2026-11-27",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27-14089986.html",
-   "title": "Trade Spotlight: How should you trade TCS, Sportking India, Lodha Developers, Torrent Pharma, SBI Life... - Moneycontrol.com"
   }
  ]
 }
