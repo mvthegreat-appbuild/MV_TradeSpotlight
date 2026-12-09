@@ -1,8 +1,135 @@
 {
- "updated": "2026-12-08T03:33:59.770874+00:00",
+ "updated": "2026-12-09T04:22:49.404330+00:00",
  "days": 10,
- "articles": 13,
+ "articles": 15,
  "picks": [
+  {
+   "stock": "Amber Enterprises",
+   "cmp": 7100.0,
+   "call": "BUY",
+   "targets": [
+    7600.0
+   ],
+   "stop_loss": 6850.0,
+   "period": "Positional",
+   "broker": "Kotak Neo",
+   "date": "2026-12-08",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
+   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass, Bank of Baroda, Nykaa, and others on December 9?"
+  },
+  {
+   "stock": "Apollo Hospitals Enterprises",
+   "cmp": 9350.0,
+   "call": "BUY",
+   "targets": [
+    9800.0
+   ],
+   "stop_loss": 9090.0,
+   "period": null,
+   "broker": "Kotak Neo",
+   "date": "2026-12-08",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
+   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass, Bank of Baroda, Nykaa, and others on December 9?"
+  },
+  {
+   "stock": "Cholamanalam Investment and Finance Company",
+   "cmp": 1759.5,
+   "call": "BUY",
+   "targets": [
+    1880.0
+   ],
+   "stop_loss": 1690.0,
+   "period": null,
+   "broker": "Kotak Neo",
+   "date": "2026-12-08",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
+   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass, Bank of Baroda, Nykaa, and others on December 9?"
+  },
+  {
+   "stock": "Inox India",
+   "cmp": 2345.4,
+   "call": "BUY",
+   "targets": [
+    2630.0
+   ],
+   "stop_loss": 2280.0,
+   "period": "Swing",
+   "broker": "Waves Strategy Advisors",
+   "date": "2026-12-08",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
+   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass, Bank of Baroda, Nykaa, and others on December 9?"
+  },
+  {
+   "stock": "Raymond",
+   "cmp": 1403.7,
+   "call": "BUY",
+   "targets": [
+    1410.0,
+    1460.0
+   ],
+   "stop_loss": 1310.0,
+   "period": null,
+   "broker": "Waves Strategy Advisors",
+   "date": "2026-12-08",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
+   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass, Bank of Baroda, Nykaa, and others on December 9?"
+  },
+  {
+   "stock": "Asahi India Glass",
+   "cmp": 1239.7,
+   "call": "BUY",
+   "targets": [
+    1320.0
+   ],
+   "stop_loss": 1170.0,
+   "period": "Short-term",
+   "broker": "Waves Strategy Advisors",
+   "date": "2026-12-08",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
+   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass, Bank of Baroda, Nykaa, and others on December 9?"
+  },
+  {
+   "stock": "Bank of Baroda",
+   "cmp": 292.45,
+   "call": "BUY",
+   "targets": [
+    310.0
+   ],
+   "stop_loss": 280.0,
+   "period": "Swing",
+   "broker": "Renaissance",
+   "date": "2026-12-08",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
+   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass, Bank of Baroda, Nykaa, and others on December 9?"
+  },
+  {
+   "stock": "Eicher Motors",
+   "cmp": 8246.0,
+   "call": "BUY",
+   "targets": [
+    8750.0
+   ],
+   "stop_loss": 7990.0,
+   "period": null,
+   "broker": "Renaissance",
+   "date": "2026-12-08",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
+   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass, Bank of Baroda, Nykaa, and others on December 9?"
+  },
+  {
+   "stock": "FSN E-Commerce Ventures Nykaa",
+   "cmp": 370.4,
+   "call": "BUY",
+   "targets": [
+    395.0
+   ],
+   "stop_loss": 357.0,
+   "period": null,
+   "broker": "Renaissance",
+   "date": "2026-12-08",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
+   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass, Bank of Baroda, Nykaa, and others on December 9?"
+  },
   {
    "stock": "Wipro Futures",
    "cmp": 202.69,
@@ -258,7 +385,7 @@
     635.0
    ],
    "stop_loss": 560.0,
-   "period": "Swing",
+   "period": null,
    "broker": "Axis Direct",
    "date": "2026-12-06",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
@@ -372,7 +499,7 @@
     590.0
    ],
    "stop_loss": 525.0,
-   "period": "Swing",
+   "period": null,
    "broker": "Samco Securities",
    "date": "2026-12-04",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
@@ -484,7 +611,7 @@
     3780.0
    ],
    "stop_loss": 3285.0,
-   "period": "Swing",
+   "period": null,
    "broker": "Research at Jainam",
    "date": "2026-12-03",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
@@ -600,7 +727,7 @@
     650.0
    ],
    "stop_loss": 590.0,
-   "period": "Swing",
+   "period": null,
    "broker": "Renaissance",
    "date": "2026-12-02",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html",
@@ -701,7 +828,7 @@
     540.0
    ],
    "stop_loss": 445.0,
-   "period": "Swing",
+   "period": null,
    "broker": "Research at GEPL Capital",
    "date": "2026-12-01",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
