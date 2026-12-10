@@ -1,8 +1,92 @@
 {
- "updated": "2026-12-09T04:22:49.404330+00:00",
+ "updated": "2026-12-10T04:11:27.069605+00:00",
  "days": 10,
  "articles": 15,
  "picks": [
+  {
+   "stock": "Indo-MIM",
+   "cmp": 1433.7,
+   "call": "BUY",
+   "targets": [
+    1600.0
+   ],
+   "stop_loss": 1389.0,
+   "period": null,
+   "broker": "Jainam",
+   "date": "2026-12-09",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
+   "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?"
+  },
+  {
+   "stock": "Inox India",
+   "cmp": 2.0,
+   "call": "BUY",
+   "targets": [
+    2620.0
+   ],
+   "stop_loss": 2199.0,
+   "period": null,
+   "broker": "Jainam",
+   "date": "2026-12-09",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
+   "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?"
+  },
+  {
+   "stock": "Aditya Infotech",
+   "cmp": 4528.5,
+   "call": "BUY",
+   "targets": [
+    5120.0
+   ],
+   "stop_loss": 4119.0,
+   "period": null,
+   "broker": "Jainam",
+   "date": "2026-12-09",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
+   "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?"
+  },
+  {
+   "stock": "Astra Microwave Products",
+   "cmp": 1778.8,
+   "call": "BUY",
+   "targets": [
+    1900.0
+   ],
+   "stop_loss": 1730.0,
+   "period": "Short term",
+   "broker": "SBI Securities",
+   "date": "2026-12-09",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
+   "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?"
+  },
+  {
+   "stock": "Engineers India",
+   "cmp": 318.15,
+   "call": "BUY",
+   "targets": [
+    340.0
+   ],
+   "stop_loss": 310.0,
+   "period": "Short term",
+   "broker": "SBI Securities",
+   "date": "2026-12-09",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
+   "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?"
+  },
+  {
+   "stock": "Azad Engineering",
+   "cmp": 2710.1,
+   "call": "BUY",
+   "targets": [
+    2885.0
+   ],
+   "stop_loss": 2625.0,
+   "period": "Long-term",
+   "broker": "SBI Securities",
+   "date": "2026-12-09",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
+   "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?"
+  },
   {
    "stock": "Amber Enterprises",
    "cmp": 7100.0,
@@ -41,20 +125,6 @@
    "stop_loss": 1690.0,
    "period": null,
    "broker": "Kotak Neo",
-   "date": "2026-12-08",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
-   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass, Bank of Baroda, Nykaa, and others on December 9?"
-  },
-  {
-   "stock": "Inox India",
-   "cmp": 2345.4,
-   "call": "BUY",
-   "targets": [
-    2630.0
-   ],
-   "stop_loss": 2280.0,
-   "period": "Swing",
-   "broker": "Waves Strategy Advisors",
    "date": "2026-12-08",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
    "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass, Bank of Baroda, Nykaa, and others on December 9?"
@@ -286,9 +356,9 @@
    "stop_loss": 1040.0,
    "period": null,
    "broker": "Angel One",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?"
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
   },
   {
    "stock": "Cohance Lifesciences",
@@ -300,9 +370,9 @@
    "stop_loss": 450.0,
    "period": null,
    "broker": "Angel One",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?"
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
   },
   {
    "stock": "Zensar Technologies",
@@ -315,9 +385,9 @@
    "stop_loss": 500.0,
    "period": "Swing",
    "broker": "Angel One",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?"
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
   },
   {
    "stock": "Cipla",
@@ -329,9 +399,9 @@
    "stop_loss": 1448.0,
    "period": null,
    "broker": "Teji Mandi",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?"
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
   },
   {
    "stock": "Godrej Consumer Products",
@@ -343,9 +413,9 @@
    "stop_loss": 916.0,
    "period": null,
    "broker": "Teji Mandi",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?"
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
   },
   {
    "stock": "Tata Motors Commercial Vehicles",
@@ -357,9 +427,9 @@
    "stop_loss": 420.0,
    "period": null,
    "broker": "Teji Mandi",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?"
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
   },
   {
    "stock": "Petronet LNG",
@@ -372,9 +442,9 @@
    "stop_loss": 335.0,
    "period": null,
    "broker": "Axis Direct",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?"
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
   },
   {
    "stock": "Star Health and Allied Insurance Company",
@@ -387,9 +457,9 @@
    "stop_loss": 560.0,
    "period": null,
    "broker": "Axis Direct",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?"
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
   },
   {
    "stock": "Canara Bank",
@@ -618,122 +688,6 @@
    "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet... - Moneycontrol.com"
   },
   {
-   "stock": "GAIL India",
-   "cmp": 190.92,
-   "call": "BUY",
-   "targets": [
-    205.0
-   ],
-   "stop_loss": 184.0,
-   "period": "Positional",
-   "broker": "Kotak Neo",
-   "date": "2026-12-02",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html",
-   "title": "Trade Spotlight: How should you trade GAIL, Sona BLW Precision, Deepak Fertilizers, BHEL, LIC Housing... - Moneycontrol.com"
-  },
-  {
-   "stock": "Rail Vikas Nigam",
-   "cmp": 192.91,
-   "call": "BUY",
-   "targets": [
-    207.0
-   ],
-   "stop_loss": 185.0,
-   "period": null,
-   "broker": "Kotak Neo",
-   "date": "2026-12-02",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html",
-   "title": "Trade Spotlight: How should you trade GAIL, Sona BLW Precision, Deepak Fertilizers, BHEL, LIC Housing... - Moneycontrol.com"
-  },
-  {
-   "stock": "Whirlpool of India",
-   "cmp": 811.2,
-   "call": "BUY",
-   "targets": [
-    870.0
-   ],
-   "stop_loss": 780.0,
-   "period": null,
-   "broker": "Kotak Neo",
-   "date": "2026-12-02",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html",
-   "title": "Trade Spotlight: How should you trade GAIL, Sona BLW Precision, Deepak Fertilizers, BHEL, LIC Housing... - Moneycontrol.com"
-  },
-  {
-   "stock": "Sona BLW Precision Forgings",
-   "cmp": 942.5,
-   "call": "BUY",
-   "targets": [
-    985.0,
-    1020.0
-   ],
-   "stop_loss": 908.0,
-   "period": "Swing",
-   "broker": "Waves Strategy Advisors",
-   "date": "2026-12-02",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html",
-   "title": "Trade Spotlight: How should you trade GAIL, Sona BLW Precision, Deepak Fertilizers, BHEL, LIC Housing... - Moneycontrol.com"
-  },
-  {
-   "stock": "Sobha",
-   "cmp": 1365.5,
-   "call": "BUY",
-   "targets": [
-    1462.0,
-    1500.0
-   ],
-   "stop_loss": 1320.0,
-   "period": null,
-   "broker": "Waves Strategy Advisors",
-   "date": "2026-12-02",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html",
-   "title": "Trade Spotlight: How should you trade GAIL, Sona BLW Precision, Deepak Fertilizers, BHEL, LIC Housing... - Moneycontrol.com"
-  },
-  {
-   "stock": "Deepak Fertilizers and Petrochemicals Corporation",
-   "cmp": 1519.3,
-   "call": "BUY",
-   "targets": [
-    1550.0,
-    1560.0,
-    1600.0
-   ],
-   "stop_loss": 1440.0,
-   "period": null,
-   "broker": "Waves Strategy Advisors",
-   "date": "2026-12-02",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html",
-   "title": "Trade Spotlight: How should you trade GAIL, Sona BLW Precision, Deepak Fertilizers, BHEL, LIC Housing... - Moneycontrol.com"
-  },
-  {
-   "stock": "Bharat Heavy Electricals",
-   "cmp": 446.35,
-   "call": "BUY",
-   "targets": [
-    475.0
-   ],
-   "stop_loss": 429.0,
-   "period": null,
-   "broker": "Renaissance",
-   "date": "2026-12-02",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html",
-   "title": "Trade Spotlight: How should you trade GAIL, Sona BLW Precision, Deepak Fertilizers, BHEL, LIC Housing... - Moneycontrol.com"
-  },
-  {
-   "stock": "LIC Housing Finance",
-   "cmp": 610.65,
-   "call": "BUY",
-   "targets": [
-    650.0
-   ],
-   "stop_loss": 590.0,
-   "period": null,
-   "broker": "Renaissance",
-   "date": "2026-12-02",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html",
-   "title": "Trade Spotlight: How should you trade GAIL, Sona BLW Precision, Deepak Fertilizers, BHEL, LIC Housing... - Moneycontrol.com"
-  },
-  {
    "stock": "Larsen and Toubro Futures",
    "cmp": 4212.0,
    "call": "BUY",
@@ -774,6 +728,21 @@
    "stop_loss": 2680.0,
    "period": null,
    "broker": "Derivatives and Quant Research at ICICI Securities",
+   "date": "2026-12-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com"
+  },
+  {
+   "stock": "Sobha",
+   "cmp": 1357.0,
+   "call": "BUY",
+   "targets": [
+    1420.0,
+    1450.0
+   ],
+   "stop_loss": 1295.0,
+   "period": null,
+   "broker": "Retail Research at Mirae Asset ShareKhan",
    "date": "2026-12-01",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
    "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com"
@@ -835,121 +804,105 @@
    "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com"
   },
   {
-   "stock": "360 ONE WAM",
-   "cmp": 1230.0,
+   "stock": "GAIL India",
+   "cmp": 190.92,
    "call": "BUY",
    "targets": [
-    1385.0,
-    1390.0
+    205.0
    ],
-   "stop_loss": 1158.0,
+   "stop_loss": 184.0,
+   "period": "Positional",
+   "broker": "Kotak Neo",
+   "date": "2026-12-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html",
+   "title": "Trade Spotlight: How should you trade GAIL, Sona BLW Precision, Deepak Fertilizers, BHEL, LIC Housing Finance, and others on December 2?"
+  },
+  {
+   "stock": "Rail Vikas Nigam",
+   "cmp": 192.91,
+   "call": "BUY",
+   "targets": [
+    207.0
+   ],
+   "stop_loss": 185.0,
+   "period": null,
+   "broker": "Kotak Neo",
+   "date": "2026-12-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html",
+   "title": "Trade Spotlight: How should you trade GAIL, Sona BLW Precision, Deepak Fertilizers, BHEL, LIC Housing Finance, and others on December 2?"
+  },
+  {
+   "stock": "Whirlpool of India",
+   "cmp": 811.2,
+   "call": "BUY",
+   "targets": [
+    870.0
+   ],
+   "stop_loss": 780.0,
+   "period": null,
+   "broker": "Kotak Neo",
+   "date": "2026-12-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html",
+   "title": "Trade Spotlight: How should you trade GAIL, Sona BLW Precision, Deepak Fertilizers, BHEL, LIC Housing Finance, and others on December 2?"
+  },
+  {
+   "stock": "Sona BLW Precision Forgings",
+   "cmp": 942.5,
+   "call": "BUY",
+   "targets": [
+    985.0,
+    1020.0
+   ],
+   "stop_loss": 908.0,
    "period": "Swing",
-   "broker": "Angel One",
-   "date": "2026-11-30",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-360-one-wam-acme-solar-ather-industries-hpcl-angel-one-srf-and-others-on-november-30-14091338.html",
-   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and... - Moneycontrol.com"
+   "broker": "Waves Strategy Advisors",
+   "date": "2026-12-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html",
+   "title": "Trade Spotlight: How should you trade GAIL, Sona BLW Precision, Deepak Fertilizers, BHEL, LIC Housing Finance, and others on December 2?"
   },
   {
-   "stock": "Affle 3i",
-   "cmp": 1644.2,
+   "stock": "Deepak Fertilizers and Petrochemicals Corporation",
+   "cmp": 1519.3,
    "call": "BUY",
    "targets": [
-    1780.0,
-    1800.0
+    1550.0,
+    1560.0,
+    1600.0
    ],
-   "stop_loss": 1561.0,
-   "period": "Swing",
-   "broker": "Angel One",
-   "date": "2026-11-30",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-360-one-wam-acme-solar-ather-industries-hpcl-angel-one-srf-and-others-on-november-30-14091338.html",
-   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and... - Moneycontrol.com"
-  },
-  {
-   "stock": "Zen Technologies",
-   "cmp": 1793.2,
-   "call": "BUY",
-   "targets": [
-    2050.0,
-    2060.0
-   ],
-   "stop_loss": 1670.0,
+   "stop_loss": 1440.0,
    "period": null,
-   "broker": "Angel One",
-   "date": "2026-11-30",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-360-one-wam-acme-solar-ather-industries-hpcl-angel-one-srf-and-others-on-november-30-14091338.html",
-   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and... - Moneycontrol.com"
+   "broker": "Waves Strategy Advisors",
+   "date": "2026-12-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html",
+   "title": "Trade Spotlight: How should you trade GAIL, Sona BLW Precision, Deepak Fertilizers, BHEL, LIC Housing Finance, and others on December 2?"
   },
   {
-   "stock": "ACME Solar Holdings",
-   "cmp": 426.35,
+   "stock": "Bharat Heavy Electricals",
+   "cmp": 446.35,
    "call": "BUY",
    "targets": [
-    449.0
+    475.0
    ],
-   "stop_loss": 411.0,
+   "stop_loss": 429.0,
    "period": null,
-   "broker": "Teji Mandi",
-   "date": "2026-11-30",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-360-one-wam-acme-solar-ather-industries-hpcl-angel-one-srf-and-others-on-november-30-14091338.html",
-   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and... - Moneycontrol.com"
+   "broker": "Renaissance",
+   "date": "2026-12-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html",
+   "title": "Trade Spotlight: How should you trade GAIL, Sona BLW Precision, Deepak Fertilizers, BHEL, LIC Housing Finance, and others on December 2?"
   },
   {
-   "stock": "Ather Industries",
-   "cmp": 1761.4,
+   "stock": "LIC Housing Finance",
+   "cmp": 610.65,
    "call": "BUY",
    "targets": [
-    1926.0
+    650.0
    ],
-   "stop_loss": 1705.0,
+   "stop_loss": 590.0,
    "period": null,
-   "broker": "Teji Mandi",
-   "date": "2026-11-30",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-360-one-wam-acme-solar-ather-industries-hpcl-angel-one-srf-and-others-on-november-30-14091338.html",
-   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and... - Moneycontrol.com"
-  },
-  {
-   "stock": "Hindustan Petroleum Corporation",
-   "cmp": 386.0,
-   "call": "BUY",
-   "targets": [
-    408.0
-   ],
-   "stop_loss": 372.0,
-   "period": null,
-   "broker": "Teji Mandi",
-   "date": "2026-11-30",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-360-one-wam-acme-solar-ather-industries-hpcl-angel-one-srf-and-others-on-november-30-14091338.html",
-   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and... - Moneycontrol.com"
-  },
-  {
-   "stock": "Angel One",
-   "cmp": 376.0,
-   "call": "BUY",
-   "targets": [
-    395.0,
-    413.0
-   ],
-   "stop_loss": 359.0,
-   "period": null,
-   "broker": "Axis Direct",
-   "date": "2026-11-30",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-360-one-wam-acme-solar-ather-industries-hpcl-angel-one-srf-and-others-on-november-30-14091338.html",
-   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and... - Moneycontrol.com"
-  },
-  {
-   "stock": "KFin Technologies",
-   "cmp": 989.0,
-   "call": "BUY",
-   "targets": [
-    1040.0,
-    1080.0
-   ],
-   "stop_loss": 960.0,
-   "period": null,
-   "broker": "Axis Direct",
-   "date": "2026-11-30",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-360-one-wam-acme-solar-ather-industries-hpcl-angel-one-srf-and-others-on-november-30-14091338.html",
-   "title": "Trade Spotlight: How should you trade 360 ONE WAM, ACME Solar, Ather Industries, HPCL, Angel One, SRF, and... - Moneycontrol.com"
+   "broker": "Renaissance",
+   "date": "2026-12-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html",
+   "title": "Trade Spotlight: How should you trade GAIL, Sona BLW Precision, Deepak Fertilizers, BHEL, LIC Housing Finance, and others on December 2?"
   }
  ]
 }
