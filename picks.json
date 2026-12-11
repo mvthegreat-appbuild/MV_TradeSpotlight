@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11T04:03:59.029640+00:00",
+ "updated": "2026-12-11T04:05:30.034625+00:00",
  "days": 10,
- "articles": 14,
+ "articles": 15,
  "picks": [
   {
    "stock": "Ajanta Pharma",
@@ -519,27 +519,13 @@
    "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
   },
   {
-   "stock": "Godrej Consumer Products",
+   "stock": "Tata Motors Commercial Vehicles",
    "cmp": 935.85,
    "call": "BUY",
    "targets": [
     1005.0
    ],
    "stop_loss": 916.0,
-   "period": null,
-   "broker": "Teji Mandi",
-   "date": "2026-12-07",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
-  },
-  {
-   "stock": "Tata Motors Commercial Vehicles",
-   "cmp": 433.55,
-   "call": "BUY",
-   "targets": [
-    465.0
-   ],
-   "stop_loss": 420.0,
    "period": null,
    "broker": "Teji Mandi",
    "date": "2026-12-07",
@@ -803,6 +789,122 @@
    "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet... - Moneycontrol.com"
   },
   {
+   "stock": "Larsen and Toubro Futures",
+   "cmp": 4212.0,
+   "call": "BUY",
+   "targets": [
+    4350.0,
+    4450.0
+   ],
+   "stop_loss": 4120.0,
+   "period": null,
+   "broker": "Derivatives and Quant Research at ICICI Securities",
+   "date": "2026-12-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com"
+  },
+  {
+   "stock": "Hindustan Aeronautics Futures",
+   "cmp": 5315.0,
+   "call": "BUY",
+   "targets": [
+    5550.0,
+    5650.0
+   ],
+   "stop_loss": 5180.0,
+   "period": null,
+   "broker": "Derivatives and Quant Research at ICICI Securities",
+   "date": "2026-12-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com"
+  },
+  {
+   "stock": "Mankind Pharma Futures",
+   "cmp": 2739.5,
+   "call": "BUY",
+   "targets": [
+    2800.0,
+    2840.0
+   ],
+   "stop_loss": 2680.0,
+   "period": null,
+   "broker": "Derivatives and Quant Research at ICICI Securities",
+   "date": "2026-12-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com"
+  },
+  {
+   "stock": "Sobha",
+   "cmp": 1357.0,
+   "call": "BUY",
+   "targets": [
+    1420.0,
+    1450.0
+   ],
+   "stop_loss": 1295.0,
+   "period": null,
+   "broker": "Retail Research at Mirae Asset ShareKhan",
+   "date": "2026-12-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com"
+  },
+  {
+   "stock": "Tata Consultancy Services",
+   "cmp": 2600.2,
+   "call": "BUY",
+   "targets": [
+    2900.0
+   ],
+   "stop_loss": 2400.0,
+   "period": null,
+   "broker": "Anand Rathi",
+   "date": "2026-12-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com"
+  },
+  {
+   "stock": "Tata Technologies",
+   "cmp": 707.8,
+   "call": "BUY",
+   "targets": [
+    760.0
+   ],
+   "stop_loss": 670.0,
+   "period": "Short-term",
+   "broker": "Anand Rathi",
+   "date": "2026-12-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com"
+  },
+  {
+   "stock": "DLF",
+   "cmp": 810.0,
+   "call": "BUY",
+   "targets": [
+    920.0
+   ],
+   "stop_loss": 760.0,
+   "period": null,
+   "broker": "Research at GEPL Capital",
+   "date": "2026-12-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com"
+  },
+  {
+   "stock": "International Gemological Institute",
+   "cmp": 470.9,
+   "call": "BUY",
+   "targets": [
+    540.0
+   ],
+   "stop_loss": 445.0,
+   "period": "192 days",
+   "broker": "Research at GEPL Capital",
+   "date": "2026-12-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
+   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com"
+  },
+  {
    "stock": "GAIL India",
    "cmp": 190.92,
    "call": "BUY",
@@ -854,21 +956,6 @@
    ],
    "stop_loss": 908.0,
    "period": "Swing",
-   "broker": "Waves Strategy Advisors",
-   "date": "2026-12-01",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html",
-   "title": "Trade Spotlight: How should you trade GAIL, Sona BLW Precision, Deepak Fertilizers, BHEL, LIC Housing Finance, and others on December 2?"
-  },
-  {
-   "stock": "Sobha",
-   "cmp": 1365.5,
-   "call": "BUY",
-   "targets": [
-    1462.0,
-    1500.0
-   ],
-   "stop_loss": 1320.0,
-   "period": null,
    "broker": "Waves Strategy Advisors",
    "date": "2026-12-01",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html",
