@@ -1,8 +1,137 @@
 {
- "updated": "2026-12-10T04:11:27.069605+00:00",
+ "updated": "2026-12-11T04:03:59.029640+00:00",
  "days": 10,
- "articles": 15,
+ "articles": 14,
  "picks": [
+  {
+   "stock": "Ajanta Pharma",
+   "cmp": 3315.9,
+   "call": "BUY",
+   "targets": [
+    3480.0
+   ],
+   "stop_loss": 3230.0,
+   "period": null,
+   "broker": "Samco Securities",
+   "date": "2026-12-10",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
+   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
+  },
+  {
+   "stock": "Coromandel International",
+   "cmp": 2028.3,
+   "call": "BUY",
+   "targets": [
+    2160.0
+   ],
+   "stop_loss": 1950.0,
+   "period": null,
+   "broker": "Samco Securities",
+   "date": "2026-12-10",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
+   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
+  },
+  {
+   "stock": "Quess Corp",
+   "cmp": 344.35,
+   "call": "BUY",
+   "targets": [
+    370.0
+   ],
+   "stop_loss": 326.0,
+   "period": null,
+   "broker": "Samco Securities",
+   "date": "2026-12-10",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
+   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
+  },
+  {
+   "stock": "Nelcast",
+   "cmp": 192.65,
+   "call": "BUY",
+   "targets": [
+    240.0
+   ],
+   "stop_loss": 157.0,
+   "period": "Long term",
+   "broker": "Spark PWM",
+   "date": "2026-12-10",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
+   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
+  },
+  {
+   "stock": "Azad Engineering",
+   "cmp": 2720.0,
+   "call": "BUY",
+   "targets": [
+    2950.0
+   ],
+   "stop_loss": 2530.0,
+   "period": null,
+   "broker": "Spark PWM",
+   "date": "2026-12-10",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
+   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
+  },
+  {
+   "stock": "Diamond Power Infrastructure",
+   "cmp": 404.8,
+   "call": "BUY",
+   "targets": [
+    485.0
+   ],
+   "stop_loss": 335.0,
+   "period": "Swing",
+   "broker": "Spark PWM",
+   "date": "2026-12-10",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
+   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
+  },
+  {
+   "stock": "Pidilite Industries",
+   "cmp": 1599.8,
+   "call": "BUY",
+   "targets": [
+    1678.0,
+    1750.0
+   ],
+   "stop_loss": 1509.0,
+   "period": "20 sessions",
+   "broker": "JM Financial Services",
+   "date": "2026-12-10",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
+   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
+  },
+  {
+   "stock": "Castrol India",
+   "cmp": 192.04,
+   "call": "BUY",
+   "targets": [
+    199.9,
+    203.0
+   ],
+   "stop_loss": 186.4,
+   "period": "20 sessions",
+   "broker": "JM Financial Services",
+   "date": "2026-12-10",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
+   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
+  },
+  {
+   "stock": "KPR Mill",
+   "cmp": 1245.4,
+   "call": "BUY",
+   "targets": [
+    1330.0,
+    1380.0
+   ],
+   "stop_loss": 1170.0,
+   "period": "192 days",
+   "broker": "JM Financial Services",
+   "date": "2026-12-10",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
+   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
+  },
   {
    "stock": "Indo-MIM",
    "cmp": 1433.7,
@@ -13,7 +142,7 @@
    "stop_loss": 1389.0,
    "period": null,
    "broker": "Jainam",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
    "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?"
   },
@@ -27,7 +156,7 @@
    "stop_loss": 2199.0,
    "period": null,
    "broker": "Jainam",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
    "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?"
   },
@@ -41,7 +170,7 @@
    "stop_loss": 4119.0,
    "period": null,
    "broker": "Jainam",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
    "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?"
   },
@@ -55,7 +184,7 @@
    "stop_loss": 1730.0,
    "period": "Short term",
    "broker": "SBI Securities",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
    "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?"
   },
@@ -69,21 +198,7 @@
    "stop_loss": 310.0,
    "period": "Short term",
    "broker": "SBI Securities",
-   "date": "2026-12-09",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
-   "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?"
-  },
-  {
-   "stock": "Azad Engineering",
-   "cmp": 2710.1,
-   "call": "BUY",
-   "targets": [
-    2885.0
-   ],
-   "stop_loss": 2625.0,
-   "period": "Long-term",
-   "broker": "SBI Securities",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
    "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?"
   },
@@ -97,9 +212,9 @@
    "stop_loss": 6850.0,
    "period": "Positional",
    "broker": "Kotak Neo",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
-   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass, Bank of Baroda, Nykaa, and others on December 9?"
+   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass,... - Moneycontrol.com"
   },
   {
    "stock": "Apollo Hospitals Enterprises",
@@ -111,9 +226,9 @@
    "stop_loss": 9090.0,
    "period": null,
    "broker": "Kotak Neo",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
-   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass, Bank of Baroda, Nykaa, and others on December 9?"
+   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass,... - Moneycontrol.com"
   },
   {
    "stock": "Cholamanalam Investment and Finance Company",
@@ -125,9 +240,9 @@
    "stop_loss": 1690.0,
    "period": null,
    "broker": "Kotak Neo",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
-   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass, Bank of Baroda, Nykaa, and others on December 9?"
+   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass,... - Moneycontrol.com"
   },
   {
    "stock": "Raymond",
@@ -140,9 +255,9 @@
    "stop_loss": 1310.0,
    "period": null,
    "broker": "Waves Strategy Advisors",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
-   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass, Bank of Baroda, Nykaa, and others on December 9?"
+   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass,... - Moneycontrol.com"
   },
   {
    "stock": "Asahi India Glass",
@@ -154,9 +269,9 @@
    "stop_loss": 1170.0,
    "period": "Short-term",
    "broker": "Waves Strategy Advisors",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
-   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass, Bank of Baroda, Nykaa, and others on December 9?"
+   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass,... - Moneycontrol.com"
   },
   {
    "stock": "Bank of Baroda",
@@ -168,9 +283,9 @@
    "stop_loss": 280.0,
    "period": "Swing",
    "broker": "Renaissance",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
-   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass, Bank of Baroda, Nykaa, and others on December 9?"
+   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass,... - Moneycontrol.com"
   },
   {
    "stock": "Eicher Motors",
@@ -182,9 +297,9 @@
    "stop_loss": 7990.0,
    "period": null,
    "broker": "Renaissance",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
-   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass, Bank of Baroda, Nykaa, and others on December 9?"
+   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass,... - Moneycontrol.com"
   },
   {
    "stock": "FSN E-Commerce Ventures Nykaa",
@@ -194,11 +309,11 @@
     395.0
    ],
    "stop_loss": 357.0,
-   "period": null,
+   "period": "192 days",
    "broker": "Renaissance",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
-   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass, Bank of Baroda, Nykaa, and others on December 9?"
+   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass,... - Moneycontrol.com"
   },
   {
    "stock": "Wipro Futures",
@@ -211,9 +326,9 @@
    "stop_loss": 192.0,
    "period": "Swing",
    "broker": "Derivatives and Quant Research at ICICI Securities",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-punjab-national-bank-wipro-pennar-industries-tata-elxsi-groww-and-others-on-december-8-14098370.html",
-   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww, and others on December 8?"
+   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com"
   },
   {
    "stock": "Punjab National Bank Futures",
@@ -226,9 +341,9 @@
    "stop_loss": 144.0,
    "period": "Short-term",
    "broker": "Derivatives and Quant Research at ICICI Securities",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-punjab-national-bank-wipro-pennar-industries-tata-elxsi-groww-and-others-on-december-8-14098370.html",
-   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww, and others on December 8?"
+   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com"
   },
   {
    "stock": "Varun Beverages Futures",
@@ -241,9 +356,9 @@
    "stop_loss": 415.0,
    "period": null,
    "broker": "Derivatives and Quant Research at ICICI Securities",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-punjab-national-bank-wipro-pennar-industries-tata-elxsi-groww-and-others-on-december-8-14098370.html",
-   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww, and others on December 8?"
+   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com"
   },
   {
    "stock": "Pennar Industries",
@@ -255,9 +370,9 @@
    "stop_loss": 165.0,
    "period": null,
    "broker": "Anand Rathi",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-punjab-national-bank-wipro-pennar-industries-tata-elxsi-groww-and-others-on-december-8-14098370.html",
-   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww, and others on December 8?"
+   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com"
   },
   {
    "stock": "Waaree Energies",
@@ -269,9 +384,9 @@
    "stop_loss": 2150.0,
    "period": null,
    "broker": "Anand Rathi",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-punjab-national-bank-wipro-pennar-industries-tata-elxsi-groww-and-others-on-december-8-14098370.html",
-   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww, and others on December 8?"
+   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com"
   },
   {
    "stock": "Tata Elxsi",
@@ -283,9 +398,9 @@
    "stop_loss": 3750.0,
    "period": null,
    "broker": "Anand Rathi",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-punjab-national-bank-wipro-pennar-industries-tata-elxsi-groww-and-others-on-december-8-14098370.html",
-   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww, and others on December 8?"
+   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com"
   },
   {
    "stock": "Billionbrains Garage Ventures (Groww)",
@@ -297,9 +412,9 @@
    "stop_loss": 215.0,
    "period": null,
    "broker": "Research at GEPL Capital",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-punjab-national-bank-wipro-pennar-industries-tata-elxsi-groww-and-others-on-december-8-14098370.html",
-   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww, and others on December 8?"
+   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com"
   },
   {
    "stock": "Mankind Pharma",
@@ -311,9 +426,9 @@
    "stop_loss": 2630.0,
    "period": null,
    "broker": "Research at GEPL Capital",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-punjab-national-bank-wipro-pennar-industries-tata-elxsi-groww-and-others-on-december-8-14098370.html",
-   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww, and others on December 8?"
+   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com"
   },
   {
    "stock": "Dr Reddy's Laboratories",
@@ -326,9 +441,9 @@
    "stop_loss": 1395.0,
    "period": null,
    "broker": "Retail Research at Mirae Asset ShareKhan",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-punjab-national-bank-wipro-pennar-industries-tata-elxsi-groww-and-others-on-december-8-14098370.html",
-   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww, and others on December 8?"
+   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com"
   },
   {
    "stock": "Infosys",
@@ -341,9 +456,9 @@
    "stop_loss": 1180.0,
    "period": "Medium-term",
    "broker": "Retail Research at Mirae Asset ShareKhan",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-punjab-national-bank-wipro-pennar-industries-tata-elxsi-groww-and-others-on-december-8-14098370.html",
-   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww, and others on December 8?"
+   "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com"
   },
   {
    "stock": "Bharat Dynamics",
@@ -455,7 +570,7 @@
     635.0
    ],
    "stop_loss": 560.0,
-   "period": null,
+   "period": "192 days",
    "broker": "Axis Direct",
    "date": "2026-12-07",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
@@ -569,7 +684,7 @@
     590.0
    ],
    "stop_loss": 525.0,
-   "period": null,
+   "period": "192 days",
    "broker": "Samco Securities",
    "date": "2026-12-04",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
@@ -681,127 +796,11 @@
     3780.0
    ],
    "stop_loss": 3285.0,
-   "period": null,
+   "period": "192 days",
    "broker": "Research at Jainam",
    "date": "2026-12-03",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
    "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet... - Moneycontrol.com"
-  },
-  {
-   "stock": "Larsen and Toubro Futures",
-   "cmp": 4212.0,
-   "call": "BUY",
-   "targets": [
-    4350.0,
-    4450.0
-   ],
-   "stop_loss": 4120.0,
-   "period": null,
-   "broker": "Derivatives and Quant Research at ICICI Securities",
-   "date": "2026-12-01",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
-   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Hindustan Aeronautics Futures",
-   "cmp": 5315.0,
-   "call": "BUY",
-   "targets": [
-    5550.0,
-    5650.0
-   ],
-   "stop_loss": 5180.0,
-   "period": null,
-   "broker": "Derivatives and Quant Research at ICICI Securities",
-   "date": "2026-12-01",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
-   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Mankind Pharma Futures",
-   "cmp": 2739.5,
-   "call": "BUY",
-   "targets": [
-    2800.0,
-    2840.0
-   ],
-   "stop_loss": 2680.0,
-   "period": null,
-   "broker": "Derivatives and Quant Research at ICICI Securities",
-   "date": "2026-12-01",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
-   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Sobha",
-   "cmp": 1357.0,
-   "call": "BUY",
-   "targets": [
-    1420.0,
-    1450.0
-   ],
-   "stop_loss": 1295.0,
-   "period": null,
-   "broker": "Retail Research at Mirae Asset ShareKhan",
-   "date": "2026-12-01",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
-   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Tata Consultancy Services",
-   "cmp": 2600.2,
-   "call": "BUY",
-   "targets": [
-    2900.0
-   ],
-   "stop_loss": 2400.0,
-   "period": null,
-   "broker": "Anand Rathi",
-   "date": "2026-12-01",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
-   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Tata Technologies",
-   "cmp": 707.8,
-   "call": "BUY",
-   "targets": [
-    760.0
-   ],
-   "stop_loss": 670.0,
-   "period": "Short-term",
-   "broker": "Anand Rathi",
-   "date": "2026-12-01",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
-   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com"
-  },
-  {
-   "stock": "DLF",
-   "cmp": 810.0,
-   "call": "BUY",
-   "targets": [
-    920.0
-   ],
-   "stop_loss": 760.0,
-   "period": null,
-   "broker": "Research at GEPL Capital",
-   "date": "2026-12-01",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
-   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com"
-  },
-  {
-   "stock": "International Gemological Institute",
-   "cmp": 470.9,
-   "call": "BUY",
-   "targets": [
-    540.0
-   ],
-   "stop_loss": 445.0,
-   "period": null,
-   "broker": "Research at GEPL Capital",
-   "date": "2026-12-01",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-larsen-and-toubro-hindustan-aeronautics-mankind-pharma-sobha-infosys-tcs-and-others-on-december-1-14092298.html",
-   "title": "Trade Spotlight: How should you trade Larsen and Toubro, Hindustan Aeronautics, Mankind Pharma, Sobha,... - Moneycontrol.com"
   },
   {
    "stock": "GAIL India",
@@ -861,6 +860,21 @@
    "title": "Trade Spotlight: How should you trade GAIL, Sona BLW Precision, Deepak Fertilizers, BHEL, LIC Housing Finance, and others on December 2?"
   },
   {
+   "stock": "Sobha",
+   "cmp": 1365.5,
+   "call": "BUY",
+   "targets": [
+    1462.0,
+    1500.0
+   ],
+   "stop_loss": 1320.0,
+   "period": null,
+   "broker": "Waves Strategy Advisors",
+   "date": "2026-12-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html",
+   "title": "Trade Spotlight: How should you trade GAIL, Sona BLW Precision, Deepak Fertilizers, BHEL, LIC Housing Finance, and others on December 2?"
+  },
+  {
    "stock": "Deepak Fertilizers and Petrochemicals Corporation",
    "cmp": 1519.3,
    "call": "BUY",
@@ -898,7 +912,7 @@
     650.0
    ],
    "stop_loss": 590.0,
-   "period": null,
+   "period": "192 days",
    "broker": "Renaissance",
    "date": "2026-12-01",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-gail-sona-blw-precision-deepak-fertilizers-bhel-lic-housing-finance-and-others-on-december-2-14093427.html",
