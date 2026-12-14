@@ -1,8 +1,126 @@
 {
- "updated": "2026-12-13T16:29:18.357806+00:00",
+ "updated": "2026-12-14T03:39:20.324864+00:00",
  "days": 10,
- "articles": 11,
+ "articles": 13,
  "picks": [
+  {
+   "stock": "Ceat",
+   "cmp": 3715.5,
+   "call": "BUY",
+   "targets": [
+    3850.0,
+    3950.0
+   ],
+   "stop_loss": 3640.0,
+   "period": null,
+   "broker": "Axis Direct",
+   "date": "2026-12-13",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
+  },
+  {
+   "stock": "Endurance Technologies",
+   "cmp": 2757.8,
+   "call": "BUY",
+   "targets": [
+    2880.0,
+    2970.0
+   ],
+   "stop_loss": 2700.0,
+   "period": "3-4 weeks",
+   "broker": "Axis Direct",
+   "date": "2026-12-13",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
+  },
+  {
+   "stock": "InterGlobe Aviation",
+   "cmp": 5820.0,
+   "call": "BUY",
+   "targets": [
+    5900.0,
+    6060.0
+   ],
+   "stop_loss": 5740.0,
+   "period": "4–5 weeks",
+   "broker": "Axis Direct",
+   "date": "2026-12-13",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
+  },
+  {
+   "stock": "Apollo Tyres",
+   "cmp": 456.8,
+   "call": "BUY",
+   "targets": [
+    523.0
+   ],
+   "stop_loss": 445.0,
+   "period": null,
+   "broker": "Teji Mandi",
+   "date": "2026-12-13",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
+  },
+  {
+   "stock": "Larsen and Toubro",
+   "cmp": 4163.5,
+   "call": "BUY",
+   "targets": [
+    4440.0
+   ],
+   "stop_loss": 4090.0,
+   "period": null,
+   "broker": "Teji Mandi",
+   "date": "2026-12-13",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
+  },
+  {
+   "stock": "Axis Bank",
+   "cmp": 1467.5,
+   "call": "BUY",
+   "targets": [
+    1605.0,
+    1610.0
+   ],
+   "stop_loss": 1400.0,
+   "period": "Short-term",
+   "broker": "Angel One",
+   "date": "2026-12-13",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
+  },
+  {
+   "stock": "Poonawala Fincorp",
+   "cmp": 508.1,
+   "call": "BUY",
+   "targets": [
+    560.0,
+    572.0
+   ],
+   "stop_loss": 484.0,
+   "period": null,
+   "broker": "Angel One",
+   "date": "2026-12-13",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
+  },
+  {
+   "stock": "ITC",
+   "cmp": 305.5,
+   "call": "BUY",
+   "targets": [
+    328.0,
+    330.0
+   ],
+   "stop_loss": 287.0,
+   "period": "Short term",
+   "broker": "Angel One",
+   "date": "2026-12-13",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
+  },
   {
    "stock": "Ajanta Pharma",
    "cmp": 3315.9,
@@ -13,9 +131,9 @@
    "stop_loss": 3230.0,
    "period": null,
    "broker": "Samco Securities",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
-   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
+   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power... - Moneycontrol.com"
   },
   {
    "stock": "Coromandel International",
@@ -27,9 +145,9 @@
    "stop_loss": 1950.0,
    "period": null,
    "broker": "Samco Securities",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
-   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
+   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power... - Moneycontrol.com"
   },
   {
    "stock": "Quess Corp",
@@ -41,9 +159,9 @@
    "stop_loss": 326.0,
    "period": null,
    "broker": "Samco Securities",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
-   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
+   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power... - Moneycontrol.com"
   },
   {
    "stock": "Nelcast",
@@ -55,9 +173,9 @@
    "stop_loss": 157.0,
    "period": "Long term",
    "broker": "Spark PWM",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
-   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
+   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power... - Moneycontrol.com"
   },
   {
    "stock": "Azad Engineering",
@@ -69,9 +187,9 @@
    "stop_loss": 2530.0,
    "period": null,
    "broker": "Spark PWM",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
-   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
+   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power... - Moneycontrol.com"
   },
   {
    "stock": "Diamond Power Infrastructure",
@@ -83,9 +201,9 @@
    "stop_loss": 335.0,
    "period": "Swing",
    "broker": "Spark PWM",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
-   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
+   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power... - Moneycontrol.com"
   },
   {
    "stock": "Pidilite Industries",
@@ -98,9 +216,9 @@
    "stop_loss": 1509.0,
    "period": "20 sessions",
    "broker": "JM Financial Services",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
-   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
+   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power... - Moneycontrol.com"
   },
   {
    "stock": "Castrol India",
@@ -113,9 +231,9 @@
    "stop_loss": 186.4,
    "period": "20 sessions",
    "broker": "JM Financial Services",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
-   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
+   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power... - Moneycontrol.com"
   },
   {
    "stock": "KPR Mill",
@@ -128,9 +246,9 @@
    "stop_loss": 1170.0,
    "period": null,
    "broker": "JM Financial Services",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
-   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
+   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power... - Moneycontrol.com"
   },
   {
    "stock": "Indo-MIM",
