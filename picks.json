@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:41:08.738056+00:00",
+ "updated": "2026-12-17T03:18:01.367959+00:00",
  "days": 10,
  "articles": 14,
  "picks": [
@@ -11,7 +11,7 @@
     2750.0
    ],
    "stop_loss": 2565.0,
-   "period": "Short-term",
+   "period": "Positional",
    "broker": "Kotak Neo",
    "date": "2026-12-15",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
@@ -213,7 +213,7 @@
     3950.0
    ],
    "stop_loss": 3640.0,
-   "period": "Short-term",
+   "period": null,
    "broker": "Axis Direct",
    "date": "2026-12-14",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
@@ -316,7 +316,7 @@
     3480.0
    ],
    "stop_loss": 3230.0,
-   "period": "Short-term",
+   "period": null,
    "broker": "Samco Securities",
    "date": "2026-12-10",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
@@ -431,7 +431,7 @@
     1600.0
    ],
    "stop_loss": 1389.0,
-   "period": "Short-term",
+   "period": null,
    "broker": "Jainam",
    "date": "2026-12-10",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
@@ -501,7 +501,7 @@
     7600.0
    ],
    "stop_loss": 6850.0,
-   "period": "Short-term",
+   "period": "Positional",
    "broker": "Kotak Neo",
    "date": "2026-12-09",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
@@ -748,9 +748,9 @@
    "stop_loss": 1040.0,
    "period": null,
    "broker": "Angel One",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?"
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
   },
   {
    "stock": "Cohance Lifesciences",
@@ -762,9 +762,9 @@
    "stop_loss": 450.0,
    "period": null,
    "broker": "Angel One",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?"
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
   },
   {
    "stock": "Zensar Technologies",
@@ -777,9 +777,9 @@
    "stop_loss": 500.0,
    "period": "Swing",
    "broker": "Angel One",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?"
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
   },
   {
    "stock": "Cipla",
@@ -791,9 +791,9 @@
    "stop_loss": 1448.0,
    "period": null,
    "broker": "Teji Mandi",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?"
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
   },
   {
    "stock": "Godrej Consumer Products",
@@ -805,9 +805,9 @@
    "stop_loss": 916.0,
    "period": null,
    "broker": "Teji Mandi",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?"
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
   },
   {
    "stock": "Tata Motors Commercial Vehicles",
@@ -819,9 +819,9 @@
    "stop_loss": 420.0,
    "period": null,
    "broker": "Teji Mandi",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?"
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
   },
   {
    "stock": "Petronet LNG",
@@ -834,9 +834,9 @@
    "stop_loss": 335.0,
    "period": null,
    "broker": "Axis Direct",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?"
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
   },
   {
    "stock": "Star Health and Allied Insurance Company",
@@ -849,9 +849,9 @@
    "stop_loss": 560.0,
    "period": null,
    "broker": "Axis Direct",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?"
+   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
   }
  ]
 }
