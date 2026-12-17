@@ -1,8 +1,110 @@
 {
- "updated": "2026-12-17T03:18:01.367959+00:00",
+ "updated": "2026-12-17T08:45:02.135176+00:00",
  "days": 10,
- "articles": 14,
+ "articles": 16,
  "picks": [
+  {
+   "stock": "Rubicon Research",
+   "cmp": 2130.8,
+   "call": "BUY",
+   "targets": [
+    2280.0
+   ],
+   "stop_loss": 2030.0,
+   "period": "Short-term",
+   "broker": "Research at Jainam",
+   "date": "2026-12-16",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-rubicon-research-data-patterns-bhel-sun-pharma-solara-active-pharma-sciences-and-others-on-december-17-14105777.html",
+   "title": "Trade Spotlight: How should you trade Rubicon Research, Data Patterns, BHEL, Sun Pharma, Solara Active Pharma Sciences, and others on December 17?"
+  },
+  {
+   "stock": "Azad Engineering",
+   "cmp": 2655.6,
+   "call": "BUY",
+   "targets": [
+    2950.0
+   ],
+   "stop_loss": 2491.0,
+   "period": "Short-term",
+   "broker": "Research at Jainam",
+   "date": "2026-12-16",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-rubicon-research-data-patterns-bhel-sun-pharma-solara-active-pharma-sciences-and-others-on-december-17-14105777.html",
+   "title": "Trade Spotlight: How should you trade Rubicon Research, Data Patterns, BHEL, Sun Pharma, Solara Active Pharma Sciences, and others on December 17?"
+  },
+  {
+   "stock": "Data Patterns India",
+   "cmp": 5049.0,
+   "call": "BUY",
+   "targets": [
+    5650.0
+   ],
+   "stop_loss": 4619.0,
+   "period": null,
+   "broker": "Research at Jainam",
+   "date": "2026-12-16",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-rubicon-research-data-patterns-bhel-sun-pharma-solara-active-pharma-sciences-and-others-on-december-17-14105777.html",
+   "title": "Trade Spotlight: How should you trade Rubicon Research, Data Patterns, BHEL, Sun Pharma, Solara Active Pharma Sciences, and others on December 17?"
+  },
+  {
+   "stock": "BHEL",
+   "cmp": 447.05,
+   "call": "BUY",
+   "targets": [
+    475.0
+   ],
+   "stop_loss": 435.0,
+   "period": "Short term",
+   "broker": "SBI Securities",
+   "date": "2026-12-16",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-rubicon-research-data-patterns-bhel-sun-pharma-solara-active-pharma-sciences-and-others-on-december-17-14105777.html",
+   "title": "Trade Spotlight: How should you trade Rubicon Research, Data Patterns, BHEL, Sun Pharma, Solara Active Pharma Sciences, and others on December 17?"
+  },
+  {
+   "stock": "Sun Pharmaceutical Industries",
+   "cmp": 2084.3,
+   "call": "BUY",
+   "targets": [
+    2220.0
+   ],
+   "stop_loss": 2025.0,
+   "period": "Short term",
+   "broker": "SBI Securities",
+   "date": "2026-12-16",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-rubicon-research-data-patterns-bhel-sun-pharma-solara-active-pharma-sciences-and-others-on-december-17-14105777.html",
+   "title": "Trade Spotlight: How should you trade Rubicon Research, Data Patterns, BHEL, Sun Pharma, Solara Active Pharma Sciences, and others on December 17?"
+  },
+  {
+   "stock": "Solara Active Pharma Sciences",
+   "cmp": 740.55,
+   "call": "BUY",
+   "targets": [
+    780.0,
+    800.0,
+    850.0
+   ],
+   "stop_loss": 690.0,
+   "period": null,
+   "broker": "Kantilal Chagganlal Securities",
+   "date": "2026-12-16",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-rubicon-research-data-patterns-bhel-sun-pharma-solara-active-pharma-sciences-and-others-on-december-17-14105777.html",
+   "title": "Trade Spotlight: How should you trade Rubicon Research, Data Patterns, BHEL, Sun Pharma, Solara Active Pharma Sciences, and others on December 17?"
+  },
+  {
+   "stock": "Nelcast",
+   "cmp": 210.24,
+   "call": "BUY",
+   "targets": [
+    220.0,
+    228.0,
+    240.0
+   ],
+   "stop_loss": 190.0,
+   "period": null,
+   "broker": "Kantilal Chagganlal Securities",
+   "date": "2026-12-16",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-rubicon-research-data-patterns-bhel-sun-pharma-solara-active-pharma-sciences-and-others-on-december-17-14105777.html",
+   "title": "Trade Spotlight: How should you trade Rubicon Research, Data Patterns, BHEL, Sun Pharma, Solara Active Pharma Sciences, and others on December 17?"
+  },
   {
    "stock": "Asian Paints",
    "cmp": 2611.2,
@@ -88,20 +190,6 @@
    "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel International, Tech Mahindra, and others on December 16?"
   },
   {
-   "stock": "Sun Pharmaceutical Industries",
-   "cmp": 2042.6,
-   "call": "BUY",
-   "targets": [
-    2190.0
-   ],
-   "stop_loss": 1960.0,
-   "period": null,
-   "broker": "Renaissance",
-   "date": "2026-12-15",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
-   "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel International, Tech Mahindra, and others on December 16?"
-  },
-  {
    "stock": "Eicher Motors",
    "cmp": 8460.0,
    "call": "BUY",
@@ -126,9 +214,9 @@
    "stop_loss": 2660.0,
    "period": "Medium-term",
    "broker": "Retail Research at Mirae Asset ShareKhan",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
-   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma, Coromandel, and others on December 15?"
+   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma,... - Moneycontrol.com"
   },
   {
    "stock": "KFin Technologies",
@@ -141,9 +229,9 @@
    "stop_loss": 980.0,
    "period": null,
    "broker": "Retail Research at Mirae Asset ShareKhan",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
-   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma, Coromandel, and others on December 15?"
+   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma,... - Moneycontrol.com"
   },
   {
    "stock": "Alembic Pharmaceuticals",
@@ -156,9 +244,9 @@
    "stop_loss": 1060.0,
    "period": null,
    "broker": "Retail Research at Mirae Asset ShareKhan",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
-   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma, Coromandel, and others on December 15?"
+   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma,... - Moneycontrol.com"
   },
   {
    "stock": "Just Dial",
@@ -170,9 +258,9 @@
    "stop_loss": 685.0,
    "period": "Short-term",
    "broker": "Anand Rathi",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
-   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma, Coromandel, and others on December 15?"
+   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma,... - Moneycontrol.com"
   },
   {
    "stock": "Larsen and Toubro Futures",
@@ -185,9 +273,9 @@
    "stop_loss": 4100.0,
    "period": null,
    "broker": "Derivatives and Quant Research at ICICI Securities",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
-   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma, Coromandel, and others on December 15?"
+   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma,... - Moneycontrol.com"
   },
   {
    "stock": "Torrent Pharmaceuticals Futures",
@@ -200,9 +288,9 @@
    "stop_loss": 4980.0,
    "period": "Short-term",
    "broker": "Derivatives and Quant Research at ICICI Securities",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
-   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma, Coromandel, and others on December 15?"
+   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma,... - Moneycontrol.com"
   },
   {
    "stock": "Ceat",
@@ -215,9 +303,9 @@
    "stop_loss": 3640.0,
    "period": null,
    "broker": "Axis Direct",
-   "date": "2026-12-14",
+   "date": "2026-12-13",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres,... - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
   },
   {
    "stock": "Endurance Technologies",
@@ -230,9 +318,9 @@
    "stop_loss": 2700.0,
    "period": null,
    "broker": "Axis Direct",
-   "date": "2026-12-14",
+   "date": "2026-12-13",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres,... - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
   },
   {
    "stock": "InterGlobe Aviation",
@@ -245,9 +333,9 @@
    "stop_loss": 5740.0,
    "period": null,
    "broker": "Axis Direct",
-   "date": "2026-12-14",
+   "date": "2026-12-13",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres,... - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
   },
   {
    "stock": "Apollo Tyres",
@@ -259,9 +347,9 @@
    "stop_loss": 445.0,
    "period": null,
    "broker": "Teji Mandi",
-   "date": "2026-12-14",
+   "date": "2026-12-13",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres,... - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
   },
   {
    "stock": "Axis Bank",
@@ -274,9 +362,9 @@
    "stop_loss": 1400.0,
    "period": "Short-term",
    "broker": "Angel One",
-   "date": "2026-12-14",
+   "date": "2026-12-13",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres,... - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
   },
   {
    "stock": "Poonawala Fincorp",
@@ -289,9 +377,9 @@
    "stop_loss": 484.0,
    "period": null,
    "broker": "Angel One",
-   "date": "2026-12-14",
+   "date": "2026-12-13",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres,... - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
   },
   {
    "stock": "ITC",
@@ -304,9 +392,9 @@
    "stop_loss": 287.0,
    "period": "Short-term",
    "broker": "Angel One",
-   "date": "2026-12-14",
+   "date": "2026-12-13",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres,... - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
   },
   {
    "stock": "Ajanta Pharma",
@@ -318,9 +406,9 @@
    "stop_loss": 3230.0,
    "period": null,
    "broker": "Samco Securities",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
-   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
+   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power... - Moneycontrol.com"
   },
   {
    "stock": "Quess Corp",
@@ -332,37 +420,9 @@
    "stop_loss": 326.0,
    "period": null,
    "broker": "Samco Securities",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
-   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
-  },
-  {
-   "stock": "Nelcast",
-   "cmp": 192.65,
-   "call": "BUY",
-   "targets": [
-    240.0
-   ],
-   "stop_loss": 157.0,
-   "period": "Long term",
-   "broker": "Spark PWM",
-   "date": "2026-12-10",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
-   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
-  },
-  {
-   "stock": "Azad Engineering",
-   "cmp": 2720.0,
-   "call": "BUY",
-   "targets": [
-    2950.0
-   ],
-   "stop_loss": 2530.0,
-   "period": null,
-   "broker": "Spark PWM",
-   "date": "2026-12-10",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
-   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
+   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power... - Moneycontrol.com"
   },
   {
    "stock": "Diamond Power Infrastructure",
@@ -374,9 +434,9 @@
    "stop_loss": 335.0,
    "period": "Swing",
    "broker": "Spark PWM",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
-   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
+   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power... - Moneycontrol.com"
   },
   {
    "stock": "Pidilite Industries",
@@ -389,9 +449,9 @@
    "stop_loss": 1509.0,
    "period": "20 sessions",
    "broker": "JM Financial Services",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
-   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
+   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power... - Moneycontrol.com"
   },
   {
    "stock": "Castrol India",
@@ -404,9 +464,9 @@
    "stop_loss": 186.4,
    "period": "20 sessions",
    "broker": "JM Financial Services",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
-   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
+   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power... - Moneycontrol.com"
   },
   {
    "stock": "KPR Mill",
@@ -419,9 +479,9 @@
    "stop_loss": 1170.0,
    "period": null,
    "broker": "JM Financial Services",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
-   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?"
+   "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power... - Moneycontrol.com"
   },
   {
    "stock": "Indo-MIM",
@@ -736,122 +796,6 @@
    "date": "2026-12-08",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-punjab-national-bank-wipro-pennar-industries-tata-elxsi-groww-and-others-on-december-8-14098370.html",
    "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Bharat Dynamics",
-   "cmp": 1130.7,
-   "call": "BUY",
-   "targets": [
-    1240.0,
-    1280.0
-   ],
-   "stop_loss": 1040.0,
-   "period": null,
-   "broker": "Angel One",
-   "date": "2026-12-07",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
-  },
-  {
-   "stock": "Cohance Lifesciences",
-   "cmp": 515.6,
-   "call": "BUY",
-   "targets": [
-    600.0
-   ],
-   "stop_loss": 450.0,
-   "period": null,
-   "broker": "Angel One",
-   "date": "2026-12-07",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
-  },
-  {
-   "stock": "Zensar Technologies",
-   "cmp": 558.45,
-   "call": "BUY",
-   "targets": [
-    620.0,
-    645.0
-   ],
-   "stop_loss": 500.0,
-   "period": "Swing",
-   "broker": "Angel One",
-   "date": "2026-12-07",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
-  },
-  {
-   "stock": "Cipla",
-   "cmp": 1470.0,
-   "call": "BUY",
-   "targets": [
-    1539.0
-   ],
-   "stop_loss": 1448.0,
-   "period": null,
-   "broker": "Teji Mandi",
-   "date": "2026-12-07",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
-  },
-  {
-   "stock": "Godrej Consumer Products",
-   "cmp": 935.85,
-   "call": "BUY",
-   "targets": [
-    1005.0
-   ],
-   "stop_loss": 916.0,
-   "period": null,
-   "broker": "Teji Mandi",
-   "date": "2026-12-07",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
-  },
-  {
-   "stock": "Tata Motors Commercial Vehicles",
-   "cmp": 433.55,
-   "call": "BUY",
-   "targets": [
-    465.0
-   ],
-   "stop_loss": 420.0,
-   "period": null,
-   "broker": "Teji Mandi",
-   "date": "2026-12-07",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
-  },
-  {
-   "stock": "Petronet LNG",
-   "cmp": 345.0,
-   "call": "BUY",
-   "targets": [
-    360.0,
-    370.0
-   ],
-   "stop_loss": 335.0,
-   "period": null,
-   "broker": "Axis Direct",
-   "date": "2026-12-07",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
-  },
-  {
-   "stock": "Star Health and Allied Insurance Company",
-   "cmp": 589.0,
-   "call": "BUY",
-   "targets": [
-    610.0,
-    635.0
-   ],
-   "stop_loss": 560.0,
-   "period": null,
-   "broker": "Axis Direct",
-   "date": "2026-12-07",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej... - Moneycontrol.com"
   }
  ]
 }
