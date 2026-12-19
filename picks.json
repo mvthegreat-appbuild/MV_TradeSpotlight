@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T08:39:10.225099+00:00",
+ "updated": "2026-12-19T08:21:41.690995+00:00",
  "days": 10,
- "articles": 16,
+ "articles": 14,
  "picks": [
   {
    "stock": "Physicswallah",
@@ -652,105 +652,6 @@
    "date": "2026-12-10",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
    "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Amber Enterprises",
-   "cmp": 7100.0,
-   "call": "BUY",
-   "targets": [
-    7600.0
-   ],
-   "stop_loss": 6850.0,
-   "period": "Positional",
-   "broker": "Kotak Neo",
-   "date": "2026-12-09",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
-   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Apollo Hospitals Enterprises",
-   "cmp": 9350.0,
-   "call": "BUY",
-   "targets": [
-    9800.0
-   ],
-   "stop_loss": 9090.0,
-   "period": null,
-   "broker": "Kotak Neo",
-   "date": "2026-12-09",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
-   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Cholamanalam Investment and Finance Company",
-   "cmp": 1759.5,
-   "call": "BUY",
-   "targets": [
-    1880.0
-   ],
-   "stop_loss": 1690.0,
-   "period": null,
-   "broker": "Kotak Neo",
-   "date": "2026-12-09",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
-   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Raymond",
-   "cmp": 1403.7,
-   "call": "BUY",
-   "targets": [
-    1410.0,
-    1460.0
-   ],
-   "stop_loss": 1310.0,
-   "period": null,
-   "broker": "Waves Strategy Advisors",
-   "date": "2026-12-09",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
-   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Asahi India Glass",
-   "cmp": 1239.7,
-   "call": "BUY",
-   "targets": [
-    1320.0
-   ],
-   "stop_loss": 1170.0,
-   "period": "Short-term",
-   "broker": "Waves Strategy Advisors",
-   "date": "2026-12-09",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
-   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Bank of Baroda",
-   "cmp": 292.45,
-   "call": "BUY",
-   "targets": [
-    310.0
-   ],
-   "stop_loss": 280.0,
-   "period": "Swing",
-   "broker": "Renaissance",
-   "date": "2026-12-09",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
-   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass,... - Moneycontrol.com"
-  },
-  {
-   "stock": "FSN E-Commerce Ventures Nykaa",
-   "cmp": 370.4,
-   "call": "BUY",
-   "targets": [
-    395.0
-   ],
-   "stop_loss": 357.0,
-   "period": null,
-   "broker": "Renaissance",
-   "date": "2026-12-09",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
-   "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass,... - Moneycontrol.com"
   }
  ]
 }
