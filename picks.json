@@ -1,8 +1,167 @@
 {
- "updated": "2026-12-21T09:27:06.452053+00:00",
+ "updated": "2026-12-22T09:23:48.338704+00:00",
  "days": 10,
- "articles": 6,
+ "articles": 14,
  "picks": [
+  {
+   "stock": "Titan Company",
+   "cmp": 4742.0,
+   "call": "BUY",
+   "targets": [
+    4950.0
+   ],
+   "stop_loss": 4650.0,
+   "period": "Short-term",
+   "broker": "Anand Rathi",
+   "date": "2026-12-21",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
+   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?"
+  },
+  {
+   "stock": "Infosys",
+   "cmp": 1115.0,
+   "call": "BUY",
+   "targets": [
+    1200.0
+   ],
+   "stop_loss": 1060.0,
+   "period": null,
+   "broker": "Anand Rathi",
+   "date": "2026-12-21",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
+   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?"
+  },
+  {
+   "stock": "Avanti Feeds",
+   "cmp": 821.3,
+   "call": "BUY",
+   "targets": [
+    915.0
+   ],
+   "stop_loss": 765.0,
+   "period": null,
+   "broker": "Anand Rathi",
+   "date": "2026-12-21",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
+   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?"
+  },
+  {
+   "stock": "Zydus Wellness",
+   "cmp": 458.45,
+   "call": "BUY",
+   "targets": [
+    480.0,
+    500.0
+   ],
+   "stop_loss": 435.0,
+   "period": null,
+   "broker": "Retail Research at Mirae Asset Sharekhan",
+   "date": "2026-12-21",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
+   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?"
+  },
+  {
+   "stock": "Trent",
+   "cmp": 3235.0,
+   "call": "BUY",
+   "targets": [
+    3400.0,
+    3465.0
+   ],
+   "stop_loss": 3140.0,
+   "period": "Short-term",
+   "broker": "Retail Research at Mirae Asset Sharekhan",
+   "date": "2026-12-21",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
+   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?"
+  },
+  {
+   "stock": "Metropolis Healthcare",
+   "cmp": 662.8,
+   "call": "BUY",
+   "targets": [
+    700.0,
+    730.0
+   ],
+   "stop_loss": 625.0,
+   "period": null,
+   "broker": "Retail Research at Mirae Asset Sharekhan",
+   "date": "2026-12-21",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
+   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?"
+  },
+  {
+   "stock": "Data Patterns India Futures",
+   "cmp": 5206.6,
+   "call": "BUY",
+   "targets": [
+    5500.0
+   ],
+   "stop_loss": 5050.0,
+   "period": "Swing",
+   "broker": "Derivatives and Quant Research at ICICI Securities",
+   "date": "2026-12-21",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
+   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?"
+  },
+  {
+   "stock": "Zydus Lifesciences Futures",
+   "cmp": 1329.8,
+   "call": "BUY",
+   "targets": [
+    1430.0,
+    1480.0
+   ],
+   "stop_loss": 1275.0,
+   "period": "Swing",
+   "broker": "Derivatives and Quant Research at ICICI Securities",
+   "date": "2026-12-21",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
+   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?"
+  },
+  {
+   "stock": "Jubilant Foodworks Futures",
+   "cmp": 430.15,
+   "call": "BUY",
+   "targets": [
+    465.0,
+    480.0
+   ],
+   "stop_loss": 410.0,
+   "period": null,
+   "broker": "Derivatives and Quant Research at ICICI Securities",
+   "date": "2026-12-21",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
+   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?"
+  },
+  {
+   "stock": "FSN E-Commerce Ventures Nykaa",
+   "cmp": 383.65,
+   "call": "BUY",
+   "targets": [
+    428.0
+   ],
+   "stop_loss": 350.0,
+   "period": null,
+   "broker": "Research at GEPL Capital",
+   "date": "2026-12-21",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
+   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?"
+  },
+  {
+   "stock": "Belrise Industries",
+   "cmp": 279.65,
+   "call": "BUY",
+   "targets": [
+    345.0
+   ],
+   "stop_loss": 250.0,
+   "period": null,
+   "broker": "Research at GEPL Capital",
+   "date": "2026-12-21",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
+   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?"
+  },
   {
    "stock": "Avalon Technologies",
    "cmp": 2230.3,
@@ -146,9 +305,9 @@
    "stop_loss": 129.32,
    "period": null,
    "broker": "JM Financial Services",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
-   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?"
+   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max... - Moneycontrol.com"
   },
   {
    "stock": "Star Health and Allied Insurance Company",
@@ -161,9 +320,9 @@
    "stop_loss": 545.0,
    "period": null,
    "broker": "JM Financial Services",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
-   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?"
+   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max... - Moneycontrol.com"
   },
   {
    "stock": "Blue Star",
@@ -176,9 +335,9 @@
    "stop_loss": 1595.0,
    "period": null,
    "broker": "JM Financial Services",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
-   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?"
+   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max... - Moneycontrol.com"
   },
   {
    "stock": "Alembic Pharmaceuticals",
@@ -190,9 +349,9 @@
    "stop_loss": 1030.0,
    "period": "Medium term",
    "broker": "Spark Capital PWM",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
-   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?"
+   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max... - Moneycontrol.com"
   },
   {
    "stock": "GMM Pfaudler",
@@ -204,9 +363,9 @@
    "stop_loss": 1415.0,
    "period": null,
    "broker": "Spark Capital PWM",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
-   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?"
+   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max... - Moneycontrol.com"
   },
   {
    "stock": "FSN E Commerce Ventures Nykaa",
@@ -218,9 +377,9 @@
    "stop_loss": 363.0,
    "period": null,
    "broker": "Spark Capital PWM",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
-   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?"
+   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max... - Moneycontrol.com"
   },
   {
    "stock": "Max Healthcare Institute",
@@ -232,9 +391,9 @@
    "stop_loss": 1085.0,
    "period": "Swing",
    "broker": "Samco Securities",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
-   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?"
+   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max... - Moneycontrol.com"
   },
   {
    "stock": "Action Construction Equipment",
@@ -246,9 +405,9 @@
    "stop_loss": 1305.0,
    "period": null,
    "broker": "Samco Securities",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
-   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?"
+   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max... - Moneycontrol.com"
   },
   {
    "stock": "Azad Engineering",
@@ -260,9 +419,9 @@
    "stop_loss": 2650.0,
    "period": "Short-term",
    "broker": "Samco Securities",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
-   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?"
+   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max... - Moneycontrol.com"
   },
   {
    "stock": "Rubicon Research",
@@ -274,9 +433,9 @@
    "stop_loss": 2030.0,
    "period": "Short-term",
    "broker": "Research at Jainam",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-rubicon-research-data-patterns-bhel-sun-pharma-solara-active-pharma-sciences-and-others-on-december-17-14105777.html",
-   "title": "Trade Spotlight: How should you trade Rubicon Research, Data Patterns, BHEL, Sun Pharma, Solara Active Pharma Sciences, and others on December 17?"
+   "title": "Trade Spotlight: How should you trade Rubicon Research, Data Patterns, BHEL, Sun Pharma, Solara Active... - Moneycontrol.com"
   },
   {
    "stock": "BHEL",
@@ -288,9 +447,9 @@
    "stop_loss": 435.0,
    "period": "Short term",
    "broker": "SBI Securities",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-rubicon-research-data-patterns-bhel-sun-pharma-solara-active-pharma-sciences-and-others-on-december-17-14105777.html",
-   "title": "Trade Spotlight: How should you trade Rubicon Research, Data Patterns, BHEL, Sun Pharma, Solara Active Pharma Sciences, and others on December 17?"
+   "title": "Trade Spotlight: How should you trade Rubicon Research, Data Patterns, BHEL, Sun Pharma, Solara Active... - Moneycontrol.com"
   },
   {
    "stock": "Sun Pharmaceutical Industries",
@@ -302,9 +461,9 @@
    "stop_loss": 2025.0,
    "period": "Short term",
    "broker": "SBI Securities",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-rubicon-research-data-patterns-bhel-sun-pharma-solara-active-pharma-sciences-and-others-on-december-17-14105777.html",
-   "title": "Trade Spotlight: How should you trade Rubicon Research, Data Patterns, BHEL, Sun Pharma, Solara Active Pharma Sciences, and others on December 17?"
+   "title": "Trade Spotlight: How should you trade Rubicon Research, Data Patterns, BHEL, Sun Pharma, Solara Active... - Moneycontrol.com"
   },
   {
    "stock": "Solara Active Pharma Sciences",
@@ -318,9 +477,9 @@
    "stop_loss": 690.0,
    "period": null,
    "broker": "Kantilal Chagganlal Securities",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-rubicon-research-data-patterns-bhel-sun-pharma-solara-active-pharma-sciences-and-others-on-december-17-14105777.html",
-   "title": "Trade Spotlight: How should you trade Rubicon Research, Data Patterns, BHEL, Sun Pharma, Solara Active Pharma Sciences, and others on December 17?"
+   "title": "Trade Spotlight: How should you trade Rubicon Research, Data Patterns, BHEL, Sun Pharma, Solara Active... - Moneycontrol.com"
   },
   {
    "stock": "Nelcast",
@@ -334,9 +493,9 @@
    "stop_loss": 190.0,
    "period": null,
    "broker": "Kantilal Chagganlal Securities",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-rubicon-research-data-patterns-bhel-sun-pharma-solara-active-pharma-sciences-and-others-on-december-17-14105777.html",
-   "title": "Trade Spotlight: How should you trade Rubicon Research, Data Patterns, BHEL, Sun Pharma, Solara Active Pharma Sciences, and others on December 17?"
+   "title": "Trade Spotlight: How should you trade Rubicon Research, Data Patterns, BHEL, Sun Pharma, Solara Active... - Moneycontrol.com"
   },
   {
    "stock": "Asian Paints",
@@ -348,9 +507,9 @@
    "stop_loss": 2565.0,
    "period": "Positional",
    "broker": "Kotak Neo",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
-   "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel International, Tech Mahindra, and others on December 16?"
+   "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel... - Moneycontrol.com"
   },
   {
    "stock": "Tech Mahindra",
@@ -362,9 +521,9 @@
    "stop_loss": 930.0,
    "period": null,
    "broker": "Kotak Neo",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
-   "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel International, Tech Mahindra, and others on December 16?"
+   "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel... - Moneycontrol.com"
   },
   {
    "stock": "SBI Life Insurance Company",
@@ -376,9 +535,9 @@
    "stop_loss": 1750.0,
    "period": null,
    "broker": "Kotak Neo",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
-   "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel International, Tech Mahindra, and others on December 16?"
+   "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel... - Moneycontrol.com"
   },
   {
    "stock": "HDFC Life Insurance Company",
@@ -390,9 +549,9 @@
    "stop_loss": 590.0,
    "period": null,
    "broker": "Waves Strategy Advisors",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
-   "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel International, Tech Mahindra, and others on December 16?"
+   "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel... - Moneycontrol.com"
   },
   {
    "stock": "Larsen and Toubro",
@@ -404,9 +563,9 @@
    "stop_loss": 4080.0,
    "period": "Swing",
    "broker": "Waves Strategy Advisors",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
-   "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel International, Tech Mahindra, and others on December 16?"
+   "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel... - Moneycontrol.com"
   },
   {
    "stock": "Coromandel International",
@@ -418,9 +577,9 @@
    "stop_loss": 1960.0,
    "period": "Short-term",
    "broker": "Waves Strategy Advisors",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
-   "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel International, Tech Mahindra, and others on December 16?"
+   "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel... - Moneycontrol.com"
   },
   {
    "stock": "Eicher Motors",
@@ -432,9 +591,9 @@
    "stop_loss": 8980.0,
    "period": null,
    "broker": "Renaissance",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
-   "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel International, Tech Mahindra, and others on December 16?"
+   "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel... - Moneycontrol.com"
   },
   {
    "stock": "HDFC AMC",
@@ -447,9 +606,9 @@
    "stop_loss": 2660.0,
    "period": "Medium-term",
    "broker": "Retail Research at Mirae Asset ShareKhan",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
-   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma, Coromandel, and others on December 15?"
+   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma,... - Moneycontrol.com"
   },
   {
    "stock": "Just Dial",
@@ -461,9 +620,9 @@
    "stop_loss": 685.0,
    "period": "Short-term",
    "broker": "Anand Rathi",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
-   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma, Coromandel, and others on December 15?"
+   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma,... - Moneycontrol.com"
   },
   {
    "stock": "Larsen and Toubro Futures",
@@ -476,9 +635,9 @@
    "stop_loss": 4100.0,
    "period": null,
    "broker": "Derivatives and Quant Research at ICICI Securities",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
-   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma, Coromandel, and others on December 15?"
+   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma,... - Moneycontrol.com"
   },
   {
    "stock": "Torrent Pharmaceuticals Futures",
@@ -491,9 +650,9 @@
    "stop_loss": 4980.0,
    "period": "Short-term",
    "broker": "Derivatives and Quant Research at ICICI Securities",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
-   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma, Coromandel, and others on December 15?"
+   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma,... - Moneycontrol.com"
   },
   {
    "stock": "Ceat",
@@ -506,9 +665,9 @@
    "stop_loss": 3640.0,
    "period": null,
    "broker": "Axis Direct",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres,... - Moneycontrol.com"
   },
   {
    "stock": "Endurance Technologies",
@@ -521,9 +680,9 @@
    "stop_loss": 2700.0,
    "period": null,
    "broker": "Axis Direct",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres,... - Moneycontrol.com"
   },
   {
    "stock": "InterGlobe Aviation",
@@ -536,9 +695,9 @@
    "stop_loss": 5740.0,
    "period": null,
    "broker": "Axis Direct",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres,... - Moneycontrol.com"
   },
   {
    "stock": "Apollo Tyres",
@@ -550,9 +709,9 @@
    "stop_loss": 445.0,
    "period": null,
    "broker": "Teji Mandi",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres,... - Moneycontrol.com"
   },
   {
    "stock": "Axis Bank",
@@ -565,9 +724,9 @@
    "stop_loss": 1400.0,
    "period": "Short-term",
    "broker": "Angel One",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres,... - Moneycontrol.com"
   },
   {
    "stock": "Poonawala Fincorp",
@@ -580,9 +739,9 @@
    "stop_loss": 484.0,
    "period": null,
    "broker": "Angel One",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres,... - Moneycontrol.com"
   },
   {
    "stock": "ITC",
@@ -595,9 +754,9 @@
    "stop_loss": 287.0,
    "period": "Short-term",
    "broker": "Angel One",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres,... - Moneycontrol.com"
   }
  ]
 }
