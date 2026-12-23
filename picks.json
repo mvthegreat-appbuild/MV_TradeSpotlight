@@ -1,21 +1,133 @@
 {
- "updated": "2026-12-22T09:23:48.338704+00:00",
+ "updated": "2026-12-23T08:59:28.354581+00:00",
  "days": 10,
- "articles": 14,
+ "articles": 16,
  "picks": [
   {
-   "stock": "Titan Company",
-   "cmp": 4742.0,
+   "stock": "Engineers India",
+   "cmp": 327.7,
    "call": "BUY",
    "targets": [
-    4950.0
+    350.0
    ],
-   "stop_loss": 4650.0,
+   "stop_loss": 309.0,
+   "period": null,
+   "broker": "Renaissance",
+   "date": "2026-12-22",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
+   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence, L&T Technology, and others on December 23?"
+  },
+  {
+   "stock": "Titan Company",
+   "cmp": 4800.0,
+   "call": "BUY",
+   "targets": [
+    5050.0
+   ],
+   "stop_loss": 4670.0,
+   "period": null,
+   "broker": "Renaissance",
+   "date": "2026-12-22",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
+   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence, L&T Technology, and others on December 23?"
+  },
+  {
+   "stock": "State Bank of India",
+   "cmp": 1086.2,
+   "call": "BUY",
+   "targets": [
+    1145.0
+   ],
+   "stop_loss": 1050.0,
+   "period": null,
+   "broker": "Renaissance",
+   "date": "2026-12-22",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
+   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence, L&T Technology, and others on December 23?"
+  },
+  {
+   "stock": "Acutaas Chemicals",
+   "cmp": 4443.5,
+   "call": "BUY",
+   "targets": [
+    4750.0
+   ],
+   "stop_loss": 4220.0,
+   "period": "Swing",
+   "broker": "Waves Strategy Advisors",
+   "date": "2026-12-22",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
+   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence, L&T Technology, and others on December 23?"
+  },
+  {
+   "stock": "Paras Defence and Space Technologies",
+   "cmp": 1642.0,
+   "call": "BUY",
+   "targets": [
+    1780.0
+   ],
+   "stop_loss": 1600.0,
+   "period": "Swing",
+   "broker": "Waves Strategy Advisors",
+   "date": "2026-12-22",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
+   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence, L&T Technology, and others on December 23?"
+  },
+  {
+   "stock": "L&T Technology Services",
+   "cmp": 4709.8,
+   "call": "BUY",
+   "targets": [
+    5120.0
+   ],
+   "stop_loss": 4550.0,
+   "period": "Swing",
+   "broker": "Waves Strategy Advisors",
+   "date": "2026-12-22",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
+   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence, L&T Technology, and others on December 23?"
+  },
+  {
+   "stock": "Prestige Estates Projects",
+   "cmp": 1654.9,
+   "call": "BUY",
+   "targets": [
+    1770.0
+   ],
+   "stop_loss": 1590.0,
    "period": "Short-term",
-   "broker": "Anand Rathi",
-   "date": "2026-12-21",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
-   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?"
+   "broker": "Kotak Neo",
+   "date": "2026-12-22",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
+   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence, L&T Technology, and others on December 23?"
+  },
+  {
+   "stock": "Garden Reach Shipbuilders & Engineers",
+   "cmp": 2195.8,
+   "call": "BUY",
+   "targets": [
+    2350.0
+   ],
+   "stop_loss": 2120.0,
+   "period": null,
+   "broker": "Kotak Neo",
+   "date": "2026-12-22",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
+   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence, L&T Technology, and others on December 23?"
+  },
+  {
+   "stock": "DCB Bank",
+   "cmp": 205.99,
+   "call": "BUY",
+   "targets": [
+    220.0
+   ],
+   "stop_loss": 199.0,
+   "period": "Short-term",
+   "broker": "Kotak Neo",
+   "date": "2026-12-22",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
+   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence, L&T Technology, and others on December 23?"
   },
   {
    "stock": "Infosys",
@@ -27,9 +139,9 @@
    "stop_loss": 1060.0,
    "period": null,
    "broker": "Anand Rathi",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
-   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?"
+   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data... - Moneycontrol.com"
   },
   {
    "stock": "Avanti Feeds",
@@ -41,9 +153,9 @@
    "stop_loss": 765.0,
    "period": null,
    "broker": "Anand Rathi",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
-   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?"
+   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data... - Moneycontrol.com"
   },
   {
    "stock": "Zydus Wellness",
@@ -56,9 +168,9 @@
    "stop_loss": 435.0,
    "period": null,
    "broker": "Retail Research at Mirae Asset Sharekhan",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
-   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?"
+   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data... - Moneycontrol.com"
   },
   {
    "stock": "Trent",
@@ -71,9 +183,9 @@
    "stop_loss": 3140.0,
    "period": "Short-term",
    "broker": "Retail Research at Mirae Asset Sharekhan",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
-   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?"
+   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data... - Moneycontrol.com"
   },
   {
    "stock": "Metropolis Healthcare",
@@ -86,9 +198,9 @@
    "stop_loss": 625.0,
    "period": null,
    "broker": "Retail Research at Mirae Asset Sharekhan",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
-   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?"
+   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data... - Moneycontrol.com"
   },
   {
    "stock": "Data Patterns India Futures",
@@ -100,9 +212,9 @@
    "stop_loss": 5050.0,
    "period": "Swing",
    "broker": "Derivatives and Quant Research at ICICI Securities",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
-   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?"
+   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data... - Moneycontrol.com"
   },
   {
    "stock": "Zydus Lifesciences Futures",
@@ -115,9 +227,9 @@
    "stop_loss": 1275.0,
    "period": "Swing",
    "broker": "Derivatives and Quant Research at ICICI Securities",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
-   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?"
+   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data... - Moneycontrol.com"
   },
   {
    "stock": "Jubilant Foodworks Futures",
@@ -130,9 +242,9 @@
    "stop_loss": 410.0,
    "period": null,
    "broker": "Derivatives and Quant Research at ICICI Securities",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
-   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?"
+   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data... - Moneycontrol.com"
   },
   {
    "stock": "FSN E-Commerce Ventures Nykaa",
@@ -144,9 +256,9 @@
    "stop_loss": 350.0,
    "period": null,
    "broker": "Research at GEPL Capital",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
-   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?"
+   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data... - Moneycontrol.com"
   },
   {
    "stock": "Belrise Industries",
@@ -156,11 +268,11 @@
     345.0
    ],
    "stop_loss": 250.0,
-   "period": null,
+   "period": "2 weeks",
    "broker": "Research at GEPL Capital",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
-   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?"
+   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data... - Moneycontrol.com"
   },
   {
    "stock": "Avalon Technologies",
@@ -491,7 +603,7 @@
     240.0
    ],
    "stop_loss": 190.0,
-   "period": null,
+   "period": "2 weeks",
    "broker": "Kantilal Chagganlal Securities",
    "date": "2026-12-17",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-rubicon-research-data-patterns-bhel-sun-pharma-solara-active-pharma-sciences-and-others-on-december-17-14105777.html",
@@ -589,7 +701,7 @@
     8160.0
    ],
    "stop_loss": 8980.0,
-   "period": null,
+   "period": "2 weeks",
    "broker": "Renaissance",
    "date": "2026-12-16",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
@@ -665,9 +777,9 @@
    "stop_loss": 3640.0,
    "period": null,
    "broker": "Axis Direct",
-   "date": "2026-12-14",
+   "date": "2026-12-13",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres,... - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
   },
   {
    "stock": "Endurance Technologies",
@@ -680,9 +792,9 @@
    "stop_loss": 2700.0,
    "period": null,
    "broker": "Axis Direct",
-   "date": "2026-12-14",
+   "date": "2026-12-13",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres,... - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
   },
   {
    "stock": "InterGlobe Aviation",
@@ -695,9 +807,9 @@
    "stop_loss": 5740.0,
    "period": null,
    "broker": "Axis Direct",
-   "date": "2026-12-14",
+   "date": "2026-12-13",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres,... - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
   },
   {
    "stock": "Apollo Tyres",
@@ -709,9 +821,9 @@
    "stop_loss": 445.0,
    "period": null,
    "broker": "Teji Mandi",
-   "date": "2026-12-14",
+   "date": "2026-12-13",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres,... - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
   },
   {
    "stock": "Axis Bank",
@@ -724,9 +836,9 @@
    "stop_loss": 1400.0,
    "period": "Short-term",
    "broker": "Angel One",
-   "date": "2026-12-14",
+   "date": "2026-12-13",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres,... - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
   },
   {
    "stock": "Poonawala Fincorp",
@@ -739,9 +851,9 @@
    "stop_loss": 484.0,
    "period": null,
    "broker": "Angel One",
-   "date": "2026-12-14",
+   "date": "2026-12-13",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres,... - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
   },
   {
    "stock": "ITC",
@@ -754,9 +866,9 @@
    "stop_loss": 287.0,
    "period": "Short-term",
    "broker": "Angel One",
-   "date": "2026-12-14",
+   "date": "2026-12-13",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres,... - Moneycontrol.com"
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
   }
  ]
 }
