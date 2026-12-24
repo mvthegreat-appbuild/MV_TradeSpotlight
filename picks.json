@@ -1,21 +1,106 @@
 {
- "updated": "2026-12-23T08:59:28.354581+00:00",
+ "updated": "2026-12-24T09:10:53.021773+00:00",
  "days": 10,
  "articles": 16,
  "picks": [
   {
-   "stock": "Engineers India",
-   "cmp": 327.7,
+   "stock": "Urban Company",
+   "cmp": 206.8,
    "call": "BUY",
    "targets": [
-    350.0
+    220.0
+   ],
+   "stop_loss": 194.0,
+   "period": "Short-term",
+   "broker": "LKP Securities",
+   "date": "2026-12-23",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
+   "title": "Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logistics, Jyoti CNC Automation, and others on December 24?"
+  },
+  {
+   "stock": "Engineers India",
+   "cmp": 324.7,
+   "call": "BUY",
+   "targets": [
+    345.0,
+    360.0
    ],
    "stop_loss": 309.0,
+   "period": "Swing",
+   "broker": "LKP Securities",
+   "date": "2026-12-23",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
+   "title": "Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logistics, Jyoti CNC Automation, and others on December 24?"
+  },
+  {
+   "stock": "eClerx Services",
+   "cmp": 1659.3,
+   "call": "BUY",
+   "targets": [
+    1750.0
+   ],
+   "stop_loss": 1600.0,
+   "period": "Swing",
+   "broker": "LKP Securities",
+   "date": "2026-12-23",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
+   "title": "Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logistics, Jyoti CNC Automation, and others on December 24?"
+  },
+  {
+   "stock": "Aegis Logistics",
+   "cmp": 1574.1,
+   "call": "BUY",
+   "targets": [
+    1800.0
+   ],
+   "stop_loss": 1465.0,
+   "period": "Short term",
+   "broker": "SBI Securities",
+   "date": "2026-12-23",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
+   "title": "Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logistics, Jyoti CNC Automation, and others on December 24?"
+  },
+  {
+   "stock": "Jyoti CNC Automation",
+   "cmp": 1188.9,
+   "call": "BUY",
+   "targets": [
+    1350.0
+   ],
+   "stop_loss": 1100.0,
+   "period": "Short term",
+   "broker": "SBI Securities",
+   "date": "2026-12-23",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
+   "title": "Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logistics, Jyoti CNC Automation, and others on December 24?"
+  },
+  {
+   "stock": "Global Health",
+   "cmp": 1582.1,
+   "call": "BUY",
+   "targets": [
+    1750.0
+   ],
+   "stop_loss": 1494.0,
    "period": null,
-   "broker": "Renaissance",
-   "date": "2026-12-22",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
-   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence, L&T Technology, and others on December 23?"
+   "broker": "Jainam",
+   "date": "2026-12-23",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
+   "title": "Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logistics, Jyoti CNC Automation, and others on December 24?"
+  },
+  {
+   "stock": "Sedemac Mechatronics",
+   "cmp": 3735.7,
+   "call": "BUY",
+   "targets": [
+    4100.0
+   ],
+   "stop_loss": 3349.0,
+   "period": null,
+   "broker": "Jainam",
+   "date": "2026-12-23",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
+   "title": "Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logistics, Jyoti CNC Automation, and others on December 24?"
   },
   {
    "stock": "Titan Company",
@@ -268,7 +353,7 @@
     345.0
    ],
    "stop_loss": 250.0,
-   "period": "2 weeks",
+   "period": null,
    "broker": "Research at GEPL Capital",
    "date": "2026-12-22",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
@@ -284,9 +369,9 @@
    "stop_loss": 2135.0,
    "period": "Long-term",
    "broker": "Teji Mandi",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?"
+   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics,... - Moneycontrol.com"
   },
   {
    "stock": "Alkem Laboratories",
@@ -298,9 +383,9 @@
    "stop_loss": 5250.0,
    "period": "Swing",
    "broker": "Teji Mandi",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?"
+   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics,... - Moneycontrol.com"
   },
   {
    "stock": "Balkrishna Industries",
@@ -312,9 +397,9 @@
    "stop_loss": 2341.0,
    "period": null,
    "broker": "Teji Mandi",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?"
+   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics,... - Moneycontrol.com"
   },
   {
    "stock": "Data Patterns India",
@@ -327,24 +412,9 @@
    "stop_loss": 4900.0,
    "period": null,
    "broker": "Axis Direct",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?"
-  },
-  {
-   "stock": "Aegis Logistics",
-   "cmp": 1468.6,
-   "call": "BUY",
-   "targets": [
-    1540.0,
-    1600.0
-   ],
-   "stop_loss": 1420.0,
-   "period": null,
-   "broker": "Axis Direct",
-   "date": "2026-12-20",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?"
+   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics,... - Moneycontrol.com"
   },
   {
    "stock": "Deepak Nitrite",
@@ -357,9 +427,9 @@
    "stop_loss": 1615.0,
    "period": "Short-term",
    "broker": "Axis Direct",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?"
+   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics,... - Moneycontrol.com"
   },
   {
    "stock": "Hindalco Industries",
@@ -372,9 +442,9 @@
    "stop_loss": 878.0,
    "period": null,
    "broker": "Angle One",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?"
+   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics,... - Moneycontrol.com"
   },
   {
    "stock": "KFin Technologies",
@@ -387,24 +457,9 @@
    "stop_loss": 920.0,
    "period": "Swing",
    "broker": "Angle One",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?"
-  },
-  {
-   "stock": "Global Health",
-   "cmp": 1596.2,
-   "call": "BUY",
-   "targets": [
-    1740.0,
-    1790.0
-   ],
-   "stop_loss": 1460.0,
-   "period": "Swing",
-   "broker": "Angle One",
-   "date": "2026-12-20",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?"
+   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics,... - Moneycontrol.com"
   },
   {
    "stock": "Physicswallah",
@@ -603,7 +658,7 @@
     240.0
    ],
    "stop_loss": 190.0,
-   "period": "2 weeks",
+   "period": null,
    "broker": "Kantilal Chagganlal Securities",
    "date": "2026-12-17",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-rubicon-research-data-patterns-bhel-sun-pharma-solara-active-pharma-sciences-and-others-on-december-17-14105777.html",
@@ -701,7 +756,7 @@
     8160.0
    ],
    "stop_loss": 8980.0,
-   "period": "2 weeks",
+   "period": null,
    "broker": "Renaissance",
    "date": "2026-12-16",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
@@ -765,110 +820,6 @@
    "date": "2026-12-15",
    "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
    "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Ceat",
-   "cmp": 3715.5,
-   "call": "BUY",
-   "targets": [
-    3850.0,
-    3950.0
-   ],
-   "stop_loss": 3640.0,
-   "period": null,
-   "broker": "Axis Direct",
-   "date": "2026-12-13",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
-  },
-  {
-   "stock": "Endurance Technologies",
-   "cmp": 2757.8,
-   "call": "BUY",
-   "targets": [
-    2880.0,
-    2970.0
-   ],
-   "stop_loss": 2700.0,
-   "period": null,
-   "broker": "Axis Direct",
-   "date": "2026-12-13",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
-  },
-  {
-   "stock": "InterGlobe Aviation",
-   "cmp": 5820.0,
-   "call": "BUY",
-   "targets": [
-    5900.0,
-    6060.0
-   ],
-   "stop_loss": 5740.0,
-   "period": null,
-   "broker": "Axis Direct",
-   "date": "2026-12-13",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
-  },
-  {
-   "stock": "Apollo Tyres",
-   "cmp": 456.8,
-   "call": "BUY",
-   "targets": [
-    523.0
-   ],
-   "stop_loss": 445.0,
-   "period": null,
-   "broker": "Teji Mandi",
-   "date": "2026-12-13",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
-  },
-  {
-   "stock": "Axis Bank",
-   "cmp": 1467.5,
-   "call": "BUY",
-   "targets": [
-    1605.0,
-    1610.0
-   ],
-   "stop_loss": 1400.0,
-   "period": "Short-term",
-   "broker": "Angel One",
-   "date": "2026-12-13",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
-  },
-  {
-   "stock": "Poonawala Fincorp",
-   "cmp": 508.1,
-   "call": "BUY",
-   "targets": [
-    560.0,
-    572.0
-   ],
-   "stop_loss": 484.0,
-   "period": null,
-   "broker": "Angel One",
-   "date": "2026-12-13",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
-  },
-  {
-   "stock": "ITC",
-   "cmp": 305.5,
-   "call": "BUY",
-   "targets": [
-    328.0,
-    330.0
-   ],
-   "stop_loss": 287.0,
-   "period": "Short-term",
-   "broker": "Angel One",
-   "date": "2026-12-13",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?"
   }
  ]
 }
