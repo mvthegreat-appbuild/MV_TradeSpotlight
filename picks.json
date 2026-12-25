@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T09:10:53.021773+00:00",
+ "updated": "2026-12-25T09:21:38.116373+00:00",
  "days": 10,
- "articles": 16,
+ "articles": 14,
  "picks": [
   {
    "stock": "Urban Company",
@@ -761,65 +761,6 @@
    "date": "2026-12-16",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
    "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel... - Moneycontrol.com"
-  },
-  {
-   "stock": "HDFC AMC",
-   "cmp": 2758.0,
-   "call": "BUY",
-   "targets": [
-    2870.0,
-    2940.0
-   ],
-   "stop_loss": 2660.0,
-   "period": "Medium-term",
-   "broker": "Retail Research at Mirae Asset ShareKhan",
-   "date": "2026-12-15",
-   "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
-   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Just Dial",
-   "cmp": 722.45,
-   "call": "BUY",
-   "targets": [
-    780.0
-   ],
-   "stop_loss": 685.0,
-   "period": "Short-term",
-   "broker": "Anand Rathi",
-   "date": "2026-12-15",
-   "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
-   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Larsen and Toubro Futures",
-   "cmp": 4185.0,
-   "call": "BUY",
-   "targets": [
-    4300.0,
-    4360.0
-   ],
-   "stop_loss": 4100.0,
-   "period": null,
-   "broker": "Derivatives and Quant Research at ICICI Securities",
-   "date": "2026-12-15",
-   "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
-   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Torrent Pharmaceuticals Futures",
-   "cmp": 5091.0,
-   "call": "BUY",
-   "targets": [
-    5250.0,
-    5350.0
-   ],
-   "stop_loss": 4980.0,
-   "period": "Short-term",
-   "broker": "Derivatives and Quant Research at ICICI Securities",
-   "date": "2026-12-15",
-   "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
-   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma,... - Moneycontrol.com"
   }
  ]
 }
