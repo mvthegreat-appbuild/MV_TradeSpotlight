@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T09:21:38.116373+00:00",
+ "updated": "2026-12-26T08:55:27.641831+00:00",
  "days": 10,
- "articles": 14,
+ "articles": 12,
  "picks": [
   {
    "stock": "Urban Company",
@@ -663,104 +663,6 @@
    "date": "2026-12-17",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-rubicon-research-data-patterns-bhel-sun-pharma-solara-active-pharma-sciences-and-others-on-december-17-14105777.html",
    "title": "Trade Spotlight: How should you trade Rubicon Research, Data Patterns, BHEL, Sun Pharma, Solara Active... - Moneycontrol.com"
-  },
-  {
-   "stock": "Asian Paints",
-   "cmp": 2611.2,
-   "call": "BUY",
-   "targets": [
-    2750.0
-   ],
-   "stop_loss": 2565.0,
-   "period": "Positional",
-   "broker": "Kotak Neo",
-   "date": "2026-12-16",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
-   "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel... - Moneycontrol.com"
-  },
-  {
-   "stock": "Tech Mahindra",
-   "cmp": 958.35,
-   "call": "BUY",
-   "targets": [
-    1020.0
-   ],
-   "stop_loss": 930.0,
-   "period": null,
-   "broker": "Kotak Neo",
-   "date": "2026-12-16",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
-   "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel... - Moneycontrol.com"
-  },
-  {
-   "stock": "SBI Life Insurance Company",
-   "cmp": 1813.0,
-   "call": "BUY",
-   "targets": [
-    1940.0
-   ],
-   "stop_loss": 1750.0,
-   "period": null,
-   "broker": "Kotak Neo",
-   "date": "2026-12-16",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
-   "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel... - Moneycontrol.com"
-  },
-  {
-   "stock": "HDFC Life Insurance Company",
-   "cmp": 609.3,
-   "call": "BUY",
-   "targets": [
-    670.0
-   ],
-   "stop_loss": 590.0,
-   "period": null,
-   "broker": "Waves Strategy Advisors",
-   "date": "2026-12-16",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
-   "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel... - Moneycontrol.com"
-  },
-  {
-   "stock": "Larsen and Toubro",
-   "cmp": 4261.0,
-   "call": "BUY",
-   "targets": [
-    4670.0
-   ],
-   "stop_loss": 4080.0,
-   "period": "Swing",
-   "broker": "Waves Strategy Advisors",
-   "date": "2026-12-16",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
-   "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel... - Moneycontrol.com"
-  },
-  {
-   "stock": "Coromandel International",
-   "cmp": 2109.5,
-   "call": "BUY",
-   "targets": [
-    2260.0
-   ],
-   "stop_loss": 1960.0,
-   "period": "Short-term",
-   "broker": "Waves Strategy Advisors",
-   "date": "2026-12-16",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
-   "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel... - Moneycontrol.com"
-  },
-  {
-   "stock": "Eicher Motors",
-   "cmp": 8460.0,
-   "call": "BUY",
-   "targets": [
-    8160.0
-   ],
-   "stop_loss": 8980.0,
-   "period": null,
-   "broker": "Renaissance",
-   "date": "2026-12-16",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
-   "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel... - Moneycontrol.com"
   }
  ]
 }
