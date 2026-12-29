@@ -1,8 +1,143 @@
 {
- "updated": "2026-12-28T10:09:47.121181+00:00",
+ "updated": "2026-12-29T09:53:27.659333+00:00",
  "days": 10,
- "articles": 10,
+ "articles": 12,
  "picks": [
+  {
+   "stock": "Kotak Mahindra Bank",
+   "cmp": 516.75,
+   "call": "BUY",
+   "targets": [
+    540.0,
+    555.0
+   ],
+   "stop_loss": 504.0,
+   "period": null,
+   "broker": "Retail Research at Mirae Asset Sharekhan",
+   "date": "2026-12-28",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html",
+   "title": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?"
+  },
+  {
+   "stock": "Allied Blenders and Distillers",
+   "cmp": 836.9,
+   "call": "BUY",
+   "targets": [
+    900.0,
+    930.0
+   ],
+   "stop_loss": 800.0,
+   "period": null,
+   "broker": "Retail Research at Mirae Asset Sharekhan",
+   "date": "2026-12-28",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html",
+   "title": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?"
+  },
+  {
+   "stock": "Bajaj Healthcare",
+   "cmp": 485.2,
+   "call": "BUY",
+   "targets": [
+    510.0,
+    530.0
+   ],
+   "stop_loss": 461.0,
+   "period": null,
+   "broker": "Retail Research at Mirae Asset Sharekhan",
+   "date": "2026-12-28",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html",
+   "title": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?"
+  },
+  {
+   "stock": "PNB Housing Finance",
+   "cmp": 1113.9,
+   "call": "BUY",
+   "targets": [
+    1195.0
+   ],
+   "stop_loss": 1055.0,
+   "period": null,
+   "broker": "Anand Rathi",
+   "date": "2026-12-28",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html",
+   "title": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?"
+  },
+  {
+   "stock": "Adani Ports and Special Economic Zone",
+   "cmp": 1835.8,
+   "call": "BUY",
+   "targets": [
+    1925.0
+   ],
+   "stop_loss": 1770.0,
+   "period": null,
+   "broker": "Anand Rathi",
+   "date": "2026-12-28",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html",
+   "title": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?"
+  },
+  {
+   "stock": "HCL Technologies",
+   "cmp": 1410.0,
+   "call": "BUY",
+   "targets": [
+    1490.0
+   ],
+   "stop_loss": 1355.0,
+   "period": null,
+   "broker": "Anand Rathi",
+   "date": "2026-12-28",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html",
+   "title": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?"
+  },
+  {
+   "stock": "Exide Industries",
+   "cmp": 414.35,
+   "call": "BUY",
+   "targets": [
+    432.0,
+    445.0,
+    460.0
+   ],
+   "stop_loss": 388.0,
+   "period": null,
+   "broker": "Kantilal Chagganlal Securities",
+   "date": "2026-12-28",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html",
+   "title": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?"
+  },
+  {
+   "stock": "Cipla",
+   "cmp": 1538.9,
+   "call": "BUY",
+   "targets": [
+    1580.0,
+    1600.0,
+    1650.0
+   ],
+   "stop_loss": 1470.0,
+   "period": null,
+   "broker": "Kantilal Chagganlal Securities",
+   "date": "2026-12-28",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html",
+   "title": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?"
+  },
+  {
+   "stock": "Sona BLW Precision Forgings",
+   "cmp": 1005.0,
+   "call": "BUY",
+   "targets": [
+    1080.0,
+    1120.0,
+    1200.0
+   ],
+   "stop_loss": 940.0,
+   "period": "Long-term",
+   "broker": "Kantilal Chagganlal Securities",
+   "date": "2026-12-28",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html",
+   "title": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?"
+  },
   {
    "stock": "Syngene International",
    "cmp": 447.6,
@@ -168,7 +303,7 @@
     5085.0
    ],
    "stop_loss": 4267.0,
-   "period": null,
+   "period": "3 days",
    "broker": "Samco Securities",
    "date": "2026-12-27",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html",
@@ -252,7 +387,7 @@
     4100.0
    ],
    "stop_loss": 3349.0,
-   "period": null,
+   "period": "3 days",
    "broker": "Jainam",
    "date": "2026-12-24",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
@@ -268,9 +403,9 @@
    "stop_loss": 4670.0,
    "period": null,
    "broker": "Renaissance",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
-   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence, L&T Technology, and others on December 23?"
+   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence,... - Moneycontrol.com"
   },
   {
    "stock": "Paras Defence and Space Technologies",
@@ -282,9 +417,9 @@
    "stop_loss": 1600.0,
    "period": "Swing",
    "broker": "Waves Strategy Advisors",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
-   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence, L&T Technology, and others on December 23?"
+   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence,... - Moneycontrol.com"
   },
   {
    "stock": "L&T Technology Services",
@@ -296,9 +431,9 @@
    "stop_loss": 4550.0,
    "period": "Swing",
    "broker": "Waves Strategy Advisors",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
-   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence, L&T Technology, and others on December 23?"
+   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence,... - Moneycontrol.com"
   },
   {
    "stock": "Prestige Estates Projects",
@@ -310,9 +445,9 @@
    "stop_loss": 1590.0,
    "period": "Short-term",
    "broker": "Kotak Neo",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
-   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence, L&T Technology, and others on December 23?"
+   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence,... - Moneycontrol.com"
   },
   {
    "stock": "Garden Reach Shipbuilders & Engineers",
@@ -324,9 +459,9 @@
    "stop_loss": 2120.0,
    "period": null,
    "broker": "Kotak Neo",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
-   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence, L&T Technology, and others on December 23?"
+   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence,... - Moneycontrol.com"
   },
   {
    "stock": "DCB Bank",
@@ -338,9 +473,9 @@
    "stop_loss": 199.0,
    "period": "Short-term",
    "broker": "Kotak Neo",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
-   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence, L&T Technology, and others on December 23?"
+   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence,... - Moneycontrol.com"
   },
   {
    "stock": "Infosys",
@@ -466,7 +601,7 @@
     345.0
    ],
    "stop_loss": 250.0,
-   "period": null,
+   "period": "3 days",
    "broker": "Research at GEPL Capital",
    "date": "2026-12-22",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
