@@ -1,8 +1,124 @@
 {
- "updated": "2026-12-29T09:53:27.659333+00:00",
+ "updated": "2026-12-30T09:43:39.350924+00:00",
  "days": 10,
- "articles": 12,
+ "articles": 13,
  "picks": [
+  {
+   "stock": "Endurance Technologies",
+   "cmp": 3070.6,
+   "call": "BUY",
+   "targets": [
+    3200.0,
+    3400.0
+   ],
+   "stop_loss": 2940.0,
+   "period": "Swing",
+   "broker": "Waves Strategy Advisors",
+   "date": "2026-12-29",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
+   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?"
+  },
+  {
+   "stock": "Billionbrains Garage Ventures Groww",
+   "cmp": 245.31,
+   "call": "BUY",
+   "targets": [
+    260.0,
+    270.0
+   ],
+   "stop_loss": 236.0,
+   "period": null,
+   "broker": "Waves Strategy Advisors",
+   "date": "2026-12-29",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
+   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?"
+  },
+  {
+   "stock": "Chalet Hotels",
+   "cmp": 945.6,
+   "call": "BUY",
+   "targets": [
+    990.0,
+    1000.0,
+    1030.0
+   ],
+   "stop_loss": 915.0,
+   "period": null,
+   "broker": "Waves Strategy Advisors",
+   "date": "2026-12-29",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
+   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?"
+  },
+  {
+   "stock": "360 ONE WAM",
+   "cmp": 1295.0,
+   "call": "BUY",
+   "targets": [
+    1380.0
+   ],
+   "stop_loss": 1245.0,
+   "period": null,
+   "broker": "Renaissance",
+   "date": "2026-12-29",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
+   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?"
+  },
+  {
+   "stock": "Crompton Greaves Consumer Electricals",
+   "cmp": 218.69,
+   "call": "BUY",
+   "targets": [
+    242.0
+   ],
+   "stop_loss": 204.0,
+   "period": null,
+   "broker": "Renaissance",
+   "date": "2026-12-29",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
+   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?"
+  },
+  {
+   "stock": "Britannia Industries",
+   "cmp": 4713.8,
+   "call": "BUY",
+   "targets": [
+    5040.0
+   ],
+   "stop_loss": 4550.0,
+   "period": null,
+   "broker": "Kotak Neo",
+   "date": "2026-12-29",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
+   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?"
+  },
+  {
+   "stock": "Tata Consultancy Services",
+   "cmp": 2470.7,
+   "call": "BUY",
+   "targets": [
+    2650.0
+   ],
+   "stop_loss": 2380.0,
+   "period": "Positional",
+   "broker": "Kotak Neo",
+   "date": "2026-12-29",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
+   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?"
+  },
+  {
+   "stock": "Delhivery",
+   "cmp": 459.7,
+   "call": "BUY",
+   "targets": [
+    490.0
+   ],
+   "stop_loss": 445.0,
+   "period": "11 months",
+   "broker": "Kotak Neo",
+   "date": "2026-12-29",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
+   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?"
+  },
   {
    "stock": "Kotak Mahindra Bank",
    "cmp": 516.75,
@@ -148,9 +264,9 @@
    "stop_loss": 434.0,
    "period": "Swing",
    "broker": "Teji Mandi",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html",
-   "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave, Engineers India, and others on December 28?"
+   "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave,... - Moneycontrol.com"
   },
   {
    "stock": "State Bank of India",
@@ -162,9 +278,9 @@
    "stop_loss": 1060.0,
    "period": "Swing",
    "broker": "Teji Mandi",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html",
-   "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave, Engineers India, and others on December 28?"
+   "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave,... - Moneycontrol.com"
   },
   {
    "stock": "Trent",
@@ -176,9 +292,9 @@
    "stop_loss": 3130.0,
    "period": null,
    "broker": "Teji Mandi",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html",
-   "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave, Engineers India, and others on December 28?"
+   "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave,... - Moneycontrol.com"
   },
   {
    "stock": "BlueStone Jewellery and Lifestyle",
@@ -190,9 +306,9 @@
    "stop_loss": 730.0,
    "period": null,
    "broker": "Spark Capital PWM",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html",
-   "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave, Engineers India, and others on December 28?"
+   "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave,... - Moneycontrol.com"
   },
   {
    "stock": "Astra Microwave Products",
@@ -204,9 +320,9 @@
    "stop_loss": 1700.0,
    "period": null,
    "broker": "Spark Capital PWM",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html",
-   "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave, Engineers India, and others on December 28?"
+   "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave,... - Moneycontrol.com"
   },
   {
    "stock": "Tata Steel",
@@ -218,9 +334,9 @@
    "stop_loss": 3.0,
    "period": null,
    "broker": "Spark Capital PWM",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html",
-   "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave, Engineers India, and others on December 28?"
+   "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave,... - Moneycontrol.com"
   },
   {
    "stock": "Engineers India",
@@ -233,9 +349,9 @@
    "stop_loss": 298.0,
    "period": null,
    "broker": "Angel One",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html",
-   "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave, Engineers India, and others on December 28?"
+   "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave,... - Moneycontrol.com"
   },
   {
    "stock": "Granules India",
@@ -248,9 +364,9 @@
    "stop_loss": 793.0,
    "period": "Short-term",
    "broker": "Angel One",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html",
-   "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave, Engineers India, and others on December 28?"
+   "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave,... - Moneycontrol.com"
   },
   {
    "stock": "IndusInd Bank",
@@ -263,9 +379,9 @@
    "stop_loss": 960.0,
    "period": "Long-term",
    "broker": "Angel One",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html",
-   "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave, Engineers India, and others on December 28?"
+   "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave,... - Moneycontrol.com"
   },
   {
    "stock": "Aether Industries",
@@ -277,9 +393,9 @@
    "stop_loss": 1965.0,
    "period": null,
    "broker": "Samco Securities",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html",
-   "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave, Engineers India, and others on December 28?"
+   "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave,... - Moneycontrol.com"
   },
   {
    "stock": "Aarti Pharmalabs",
@@ -291,9 +407,9 @@
    "stop_loss": 1165.0,
    "period": null,
    "broker": "Samco Securities",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html",
-   "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave, Engineers India, and others on December 28?"
+   "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave,... - Moneycontrol.com"
   },
   {
    "stock": "Acutaas Chemicals",
@@ -303,11 +419,11 @@
     5085.0
    ],
    "stop_loss": 4267.0,
-   "period": "3 days",
+   "period": "11 months",
    "broker": "Samco Securities",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html",
-   "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave, Engineers India, and others on December 28?"
+   "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave,... - Moneycontrol.com"
   },
   {
    "stock": "Urban Company",
@@ -387,7 +503,7 @@
     4100.0
    ],
    "stop_loss": 3349.0,
-   "period": "3 days",
+   "period": "11 months",
    "broker": "Jainam",
    "date": "2026-12-24",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
@@ -601,7 +717,7 @@
     345.0
    ],
    "stop_loss": 250.0,
-   "period": "3 days",
+   "period": "11 months",
    "broker": "Research at GEPL Capital",
    "date": "2026-12-22",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
