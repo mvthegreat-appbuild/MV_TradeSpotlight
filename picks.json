@@ -1,8 +1,120 @@
 {
- "updated": "2026-12-30T09:43:39.350924+00:00",
+ "updated": "2026-12-31T09:44:28.020028+00:00",
  "days": 10,
- "articles": 13,
+ "articles": 14,
  "picks": [
+  {
+   "stock": "Hitachi Energy India",
+   "cmp": 28910.0,
+   "call": "SELL",
+   "targets": [
+    28400.0
+   ],
+   "stop_loss": 31405.0,
+   "period": "Medium-term",
+   "broker": "Jainam",
+   "date": "2026-12-30",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-nykaa-hitachi-energy-gabriel-india-solar-industries-gujarat-fluorochemicals-and-others-on-december-31-14114194.html",
+   "title": "Trade Spotlight: How should you trade Nykaa, Hitachi Energy, Gabriel India, Solar Industries, Gujarat Fluorochemicals, and others on December 31?"
+  },
+  {
+   "stock": "Gabriel India",
+   "cmp": 1531.4,
+   "call": "BUY",
+   "targets": [
+    1674.0
+   ],
+   "stop_loss": 1449.0,
+   "period": null,
+   "broker": "Jainam",
+   "date": "2026-12-30",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-nykaa-hitachi-energy-gabriel-india-solar-industries-gujarat-fluorochemicals-and-others-on-december-31-14114194.html",
+   "title": "Trade Spotlight: How should you trade Nykaa, Hitachi Energy, Gabriel India, Solar Industries, Gujarat Fluorochemicals, and others on December 31?"
+  },
+  {
+   "stock": "Solar Industries India",
+   "cmp": 20400.0,
+   "call": "BUY",
+   "targets": [
+    20600.0
+   ],
+   "stop_loss": 19440.0,
+   "period": "Short-term",
+   "broker": "Jainam",
+   "date": "2026-12-30",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-nykaa-hitachi-energy-gabriel-india-solar-industries-gujarat-fluorochemicals-and-others-on-december-31-14114194.html",
+   "title": "Trade Spotlight: How should you trade Nykaa, Hitachi Energy, Gabriel India, Solar Industries, Gujarat Fluorochemicals, and others on December 31?"
+  },
+  {
+   "stock": "CG Power and Industrial Solutions",
+   "cmp": 734.8,
+   "call": "SELL",
+   "targets": [
+    680.0
+   ],
+   "stop_loss": 750.0,
+   "period": "Short term",
+   "broker": "SBI Securities",
+   "date": "2026-12-30",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-nykaa-hitachi-energy-gabriel-india-solar-industries-gujarat-fluorochemicals-and-others-on-december-31-14114194.html",
+   "title": "Trade Spotlight: How should you trade Nykaa, Hitachi Energy, Gabriel India, Solar Industries, Gujarat Fluorochemicals, and others on December 31?"
+  },
+  {
+   "stock": "Gujarat Fluorochemicals",
+   "cmp": 5605.5,
+   "call": "BUY",
+   "targets": [
+    5990.0
+   ],
+   "stop_loss": 5445.0,
+   "period": "Long-term",
+   "broker": "SBI Securities",
+   "date": "2026-12-30",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-nykaa-hitachi-energy-gabriel-india-solar-industries-gujarat-fluorochemicals-and-others-on-december-31-14114194.html",
+   "title": "Trade Spotlight: How should you trade Nykaa, Hitachi Energy, Gabriel India, Solar Industries, Gujarat Fluorochemicals, and others on December 31?"
+  },
+  {
+   "stock": "FSN E-Commerce Ventures Nykaa",
+   "cmp": 383.8,
+   "call": "BUY",
+   "targets": [
+    405.0
+   ],
+   "stop_loss": 370.0,
+   "period": "Short term",
+   "broker": "SBI Securities",
+   "date": "2026-12-30",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-nykaa-hitachi-energy-gabriel-india-solar-industries-gujarat-fluorochemicals-and-others-on-december-31-14114194.html",
+   "title": "Trade Spotlight: How should you trade Nykaa, Hitachi Energy, Gabriel India, Solar Industries, Gujarat Fluorochemicals, and others on December 31?"
+  },
+  {
+   "stock": "Punjab National Bank",
+   "cmp": 144.3,
+   "call": "BUY",
+   "targets": [
+    156.0
+   ],
+   "stop_loss": 136.0,
+   "period": "Positional",
+   "broker": "LKP Securities",
+   "date": "2026-12-30",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-nykaa-hitachi-energy-gabriel-india-solar-industries-gujarat-fluorochemicals-and-others-on-december-31-14114194.html",
+   "title": "Trade Spotlight: How should you trade Nykaa, Hitachi Energy, Gabriel India, Solar Industries, Gujarat Fluorochemicals, and others on December 31?"
+  },
+  {
+   "stock": "Tata Consumer Products",
+   "cmp": 1057.2,
+   "call": "SELL",
+   "targets": [
+    1020.0
+   ],
+   "stop_loss": 1080.0,
+   "period": "10 days",
+   "broker": "LKP Securities",
+   "date": "2026-12-30",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-nykaa-hitachi-energy-gabriel-india-solar-industries-gujarat-fluorochemicals-and-others-on-december-31-14114194.html",
+   "title": "Trade Spotlight: How should you trade Nykaa, Hitachi Energy, Gabriel India, Solar Industries, Gujarat Fluorochemicals, and others on December 31?"
+  },
   {
    "stock": "Endurance Technologies",
    "cmp": 3070.6,
@@ -113,7 +225,7 @@
     490.0
    ],
    "stop_loss": 445.0,
-   "period": "11 months",
+   "period": "10 days",
    "broker": "Kotak Neo",
    "date": "2026-12-29",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
@@ -419,7 +531,7 @@
     5085.0
    ],
    "stop_loss": 4267.0,
-   "period": "11 months",
+   "period": "10 days",
    "broker": "Samco Securities",
    "date": "2026-12-28",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html",
@@ -503,7 +615,7 @@
     4100.0
    ],
    "stop_loss": 3349.0,
-   "period": "11 months",
+   "period": "10 days",
    "broker": "Jainam",
    "date": "2026-12-24",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
@@ -696,20 +808,6 @@
    "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data... - Moneycontrol.com"
   },
   {
-   "stock": "FSN E-Commerce Ventures Nykaa",
-   "cmp": 383.65,
-   "call": "BUY",
-   "targets": [
-    428.0
-   ],
-   "stop_loss": 350.0,
-   "period": null,
-   "broker": "Research at GEPL Capital",
-   "date": "2026-12-22",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
-   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data... - Moneycontrol.com"
-  },
-  {
    "stock": "Belrise Industries",
    "cmp": 279.65,
    "call": "BUY",
@@ -717,113 +815,11 @@
     345.0
    ],
    "stop_loss": 250.0,
-   "period": "11 months",
+   "period": "10 days",
    "broker": "Research at GEPL Capital",
    "date": "2026-12-22",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
    "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data... - Moneycontrol.com"
-  },
-  {
-   "stock": "Avalon Technologies",
-   "cmp": 2230.3,
-   "call": "BUY",
-   "targets": [
-    2491.0
-   ],
-   "stop_loss": 2135.0,
-   "period": "Long-term",
-   "broker": "Teji Mandi",
-   "date": "2026-12-21",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Alkem Laboratories",
-   "cmp": 5392.5,
-   "call": "BUY",
-   "targets": [
-    5757.0
-   ],
-   "stop_loss": 5250.0,
-   "period": "Swing",
-   "broker": "Teji Mandi",
-   "date": "2026-12-21",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Balkrishna Industries",
-   "cmp": 2435.0,
-   "call": "BUY",
-   "targets": [
-    2558.0
-   ],
-   "stop_loss": 2341.0,
-   "period": null,
-   "broker": "Teji Mandi",
-   "date": "2026-12-21",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Data Patterns India",
-   "cmp": 5095.0,
-   "call": "BUY",
-   "targets": [
-    5200.0,
-    5350.0
-   ],
-   "stop_loss": 4900.0,
-   "period": null,
-   "broker": "Axis Direct",
-   "date": "2026-12-21",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Deepak Nitrite",
-   "cmp": 1646.6,
-   "call": "BUY",
-   "targets": [
-    1720.0,
-    1770.0
-   ],
-   "stop_loss": 1615.0,
-   "period": "Short-term",
-   "broker": "Axis Direct",
-   "date": "2026-12-21",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Hindalco Industries",
-   "cmp": 925.6,
-   "call": "BUY",
-   "targets": [
-    975.0,
-    995.0
-   ],
-   "stop_loss": 878.0,
-   "period": null,
-   "broker": "Angle One",
-   "date": "2026-12-21",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics,... - Moneycontrol.com"
-  },
-  {
-   "stock": "KFin Technologies",
-   "cmp": 1015.0,
-   "call": "BUY",
-   "targets": [
-    1100.0,
-    1140.0
-   ],
-   "stop_loss": 920.0,
-   "period": "Swing",
-   "broker": "Angle One",
-   "date": "2026-12-21",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics,... - Moneycontrol.com"
   }
  ]
 }
