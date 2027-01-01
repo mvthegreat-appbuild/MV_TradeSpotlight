@@ -1,8 +1,137 @@
 {
- "updated": "2026-12-31T09:44:28.020028+00:00",
+ "updated": "2027-01-01T10:03:25.612421+00:00",
  "days": 10,
  "articles": 14,
  "picks": [
+  {
+   "stock": "Emami",
+   "cmp": 436.8,
+   "call": "BUY",
+   "targets": [
+    475.0,
+    495.0
+   ],
+   "stop_loss": 404.0,
+   "period": null,
+   "broker": "JM Financial Services",
+   "date": "2026-12-31",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html",
+   "title": "Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?"
+  },
+  {
+   "stock": "GAIL India",
+   "cmp": 182.26,
+   "call": "BUY",
+   "targets": [
+    197.0,
+    211.0
+   ],
+   "stop_loss": 167.0,
+   "period": "Positional",
+   "broker": "JM Financial Services",
+   "date": "2026-12-31",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html",
+   "title": "Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?"
+  },
+  {
+   "stock": "Hindustan Petroleum Corporation",
+   "cmp": 396.0,
+   "call": "BUY",
+   "targets": [
+    423.0,
+    432.0
+   ],
+   "stop_loss": 379.0,
+   "period": "Positional",
+   "broker": "JM Financial Services",
+   "date": "2026-12-31",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html",
+   "title": "Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?"
+  },
+  {
+   "stock": "HCL Technologies",
+   "cmp": 1434.5,
+   "call": "BUY",
+   "targets": [
+    1530.0
+   ],
+   "stop_loss": 1365.0,
+   "period": null,
+   "broker": "Spark PWM",
+   "date": "2026-12-31",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html",
+   "title": "Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?"
+  },
+  {
+   "stock": "Jyoti CNC Automation",
+   "cmp": 1229.8,
+   "call": "BUY",
+   "targets": [
+    1380.0
+   ],
+   "stop_loss": 1145.0,
+   "period": null,
+   "broker": "Spark PWM",
+   "date": "2026-12-31",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html",
+   "title": "Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?"
+  },
+  {
+   "stock": "Eicher Motors",
+   "cmp": 8485.5,
+   "call": "BUY",
+   "targets": [
+    9600.0
+   ],
+   "stop_loss": 7880.0,
+   "period": null,
+   "broker": "Spark PWM",
+   "date": "2026-12-31",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html",
+   "title": "Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?"
+  },
+  {
+   "stock": "Honasa Consumer",
+   "cmp": 582.0,
+   "call": "BUY",
+   "targets": [
+    615.0
+   ],
+   "stop_loss": 562.0,
+   "period": null,
+   "broker": "Samco Securities",
+   "date": "2026-12-31",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html",
+   "title": "Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?"
+  },
+  {
+   "stock": "MRF",
+   "cmp": 135025.0,
+   "call": "BUY",
+   "targets": [
+    141000.0
+   ],
+   "stop_loss": 131500.0,
+   "period": "Long-term",
+   "broker": "Samco Securities",
+   "date": "2026-12-31",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html",
+   "title": "Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?"
+  },
+  {
+   "stock": "Mahanagar Gas",
+   "cmp": 1109.6,
+   "call": "BUY",
+   "targets": [
+    1180.0
+   ],
+   "stop_loss": 1075.0,
+   "period": null,
+   "broker": "Samco Securities",
+   "date": "2026-12-31",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html",
+   "title": "Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?"
+  },
   {
    "stock": "Hitachi Energy India",
    "cmp": 28910.0,
@@ -109,7 +238,7 @@
     1020.0
    ],
    "stop_loss": 1080.0,
-   "period": "10 days",
+   "period": null,
    "broker": "LKP Securities",
    "date": "2026-12-30",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-nykaa-hitachi-energy-gabriel-india-solar-industries-gujarat-fluorochemicals-and-others-on-december-31-14114194.html",
@@ -126,9 +255,9 @@
    "stop_loss": 2940.0,
    "period": "Swing",
    "broker": "Waves Strategy Advisors",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
-   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?"
+   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton... - Moneycontrol.com"
   },
   {
    "stock": "Billionbrains Garage Ventures Groww",
@@ -141,9 +270,9 @@
    "stop_loss": 236.0,
    "period": null,
    "broker": "Waves Strategy Advisors",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
-   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?"
+   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton... - Moneycontrol.com"
   },
   {
    "stock": "Chalet Hotels",
@@ -157,9 +286,9 @@
    "stop_loss": 915.0,
    "period": null,
    "broker": "Waves Strategy Advisors",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
-   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?"
+   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton... - Moneycontrol.com"
   },
   {
    "stock": "360 ONE WAM",
@@ -171,9 +300,9 @@
    "stop_loss": 1245.0,
    "period": null,
    "broker": "Renaissance",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
-   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?"
+   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton... - Moneycontrol.com"
   },
   {
    "stock": "Crompton Greaves Consumer Electricals",
@@ -185,9 +314,9 @@
    "stop_loss": 204.0,
    "period": null,
    "broker": "Renaissance",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
-   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?"
+   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton... - Moneycontrol.com"
   },
   {
    "stock": "Britannia Industries",
@@ -199,9 +328,9 @@
    "stop_loss": 4550.0,
    "period": null,
    "broker": "Kotak Neo",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
-   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?"
+   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton... - Moneycontrol.com"
   },
   {
    "stock": "Tata Consultancy Services",
@@ -213,9 +342,9 @@
    "stop_loss": 2380.0,
    "period": "Positional",
    "broker": "Kotak Neo",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
-   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?"
+   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton... - Moneycontrol.com"
   },
   {
    "stock": "Delhivery",
@@ -225,11 +354,11 @@
     490.0
    ],
    "stop_loss": 445.0,
-   "period": "10 days",
+   "period": null,
    "broker": "Kotak Neo",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
-   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?"
+   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton... - Moneycontrol.com"
   },
   {
    "stock": "Kotak Mahindra Bank",
@@ -298,20 +427,6 @@
     1925.0
    ],
    "stop_loss": 1770.0,
-   "period": null,
-   "broker": "Anand Rathi",
-   "date": "2026-12-28",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html",
-   "title": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?"
-  },
-  {
-   "stock": "HCL Technologies",
-   "cmp": 1410.0,
-   "call": "BUY",
-   "targets": [
-    1490.0
-   ],
-   "stop_loss": 1355.0,
    "period": null,
    "broker": "Anand Rathi",
    "date": "2026-12-28",
@@ -531,7 +646,7 @@
     5085.0
    ],
    "stop_loss": 4267.0,
-   "period": "10 days",
+   "period": null,
    "broker": "Samco Securities",
    "date": "2026-12-28",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html",
@@ -580,20 +695,6 @@
    "title": "Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logistics, Jyoti CNC... - Moneycontrol.com"
   },
   {
-   "stock": "Jyoti CNC Automation",
-   "cmp": 1188.9,
-   "call": "BUY",
-   "targets": [
-    1350.0
-   ],
-   "stop_loss": 1100.0,
-   "period": "Short term",
-   "broker": "SBI Securities",
-   "date": "2026-12-24",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
-   "title": "Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logistics, Jyoti CNC... - Moneycontrol.com"
-  },
-  {
    "stock": "Global Health",
    "cmp": 1582.1,
    "call": "BUY",
@@ -615,7 +716,7 @@
     4100.0
    ],
    "stop_loss": 3349.0,
-   "period": "10 days",
+   "period": null,
    "broker": "Jainam",
    "date": "2026-12-24",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
@@ -704,122 +805,6 @@
    "date": "2026-12-23",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
    "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Infosys",
-   "cmp": 1115.0,
-   "call": "BUY",
-   "targets": [
-    1200.0
-   ],
-   "stop_loss": 1060.0,
-   "period": null,
-   "broker": "Anand Rathi",
-   "date": "2026-12-22",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
-   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data... - Moneycontrol.com"
-  },
-  {
-   "stock": "Avanti Feeds",
-   "cmp": 821.3,
-   "call": "BUY",
-   "targets": [
-    915.0
-   ],
-   "stop_loss": 765.0,
-   "period": null,
-   "broker": "Anand Rathi",
-   "date": "2026-12-22",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
-   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data... - Moneycontrol.com"
-  },
-  {
-   "stock": "Zydus Wellness",
-   "cmp": 458.45,
-   "call": "BUY",
-   "targets": [
-    480.0,
-    500.0
-   ],
-   "stop_loss": 435.0,
-   "period": null,
-   "broker": "Retail Research at Mirae Asset Sharekhan",
-   "date": "2026-12-22",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
-   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data... - Moneycontrol.com"
-  },
-  {
-   "stock": "Metropolis Healthcare",
-   "cmp": 662.8,
-   "call": "BUY",
-   "targets": [
-    700.0,
-    730.0
-   ],
-   "stop_loss": 625.0,
-   "period": null,
-   "broker": "Retail Research at Mirae Asset Sharekhan",
-   "date": "2026-12-22",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
-   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data... - Moneycontrol.com"
-  },
-  {
-   "stock": "Data Patterns India Futures",
-   "cmp": 5206.6,
-   "call": "BUY",
-   "targets": [
-    5500.0
-   ],
-   "stop_loss": 5050.0,
-   "period": "Swing",
-   "broker": "Derivatives and Quant Research at ICICI Securities",
-   "date": "2026-12-22",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
-   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data... - Moneycontrol.com"
-  },
-  {
-   "stock": "Zydus Lifesciences Futures",
-   "cmp": 1329.8,
-   "call": "BUY",
-   "targets": [
-    1430.0,
-    1480.0
-   ],
-   "stop_loss": 1275.0,
-   "period": "Swing",
-   "broker": "Derivatives and Quant Research at ICICI Securities",
-   "date": "2026-12-22",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
-   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data... - Moneycontrol.com"
-  },
-  {
-   "stock": "Jubilant Foodworks Futures",
-   "cmp": 430.15,
-   "call": "BUY",
-   "targets": [
-    465.0,
-    480.0
-   ],
-   "stop_loss": 410.0,
-   "period": null,
-   "broker": "Derivatives and Quant Research at ICICI Securities",
-   "date": "2026-12-22",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
-   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data... - Moneycontrol.com"
-  },
-  {
-   "stock": "Belrise Industries",
-   "cmp": 279.65,
-   "call": "BUY",
-   "targets": [
-    345.0
-   ],
-   "stop_loss": 250.0,
-   "period": "10 days",
-   "broker": "Research at GEPL Capital",
-   "date": "2026-12-22",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
-   "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data... - Moneycontrol.com"
   }
  ]
 }
