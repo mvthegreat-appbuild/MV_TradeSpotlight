@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T10:03:25.612421+00:00",
+ "updated": "2027-01-02T09:29:25.570614+00:00",
  "days": 10,
- "articles": 14,
+ "articles": 12,
  "picks": [
   {
    "stock": "Emami",
@@ -721,90 +721,6 @@
    "date": "2026-12-24",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
    "title": "Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logistics, Jyoti CNC... - Moneycontrol.com"
-  },
-  {
-   "stock": "Titan Company",
-   "cmp": 4800.0,
-   "call": "BUY",
-   "targets": [
-    5050.0
-   ],
-   "stop_loss": 4670.0,
-   "period": null,
-   "broker": "Renaissance",
-   "date": "2026-12-23",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
-   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Paras Defence and Space Technologies",
-   "cmp": 1642.0,
-   "call": "BUY",
-   "targets": [
-    1780.0
-   ],
-   "stop_loss": 1600.0,
-   "period": "Swing",
-   "broker": "Waves Strategy Advisors",
-   "date": "2026-12-23",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
-   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence,... - Moneycontrol.com"
-  },
-  {
-   "stock": "L&T Technology Services",
-   "cmp": 4709.8,
-   "call": "BUY",
-   "targets": [
-    5120.0
-   ],
-   "stop_loss": 4550.0,
-   "period": "Swing",
-   "broker": "Waves Strategy Advisors",
-   "date": "2026-12-23",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
-   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Prestige Estates Projects",
-   "cmp": 1654.9,
-   "call": "BUY",
-   "targets": [
-    1770.0
-   ],
-   "stop_loss": 1590.0,
-   "period": "Short-term",
-   "broker": "Kotak Neo",
-   "date": "2026-12-23",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
-   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence,... - Moneycontrol.com"
-  },
-  {
-   "stock": "Garden Reach Shipbuilders & Engineers",
-   "cmp": 2195.8,
-   "call": "BUY",
-   "targets": [
-    2350.0
-   ],
-   "stop_loss": 2120.0,
-   "period": null,
-   "broker": "Kotak Neo",
-   "date": "2026-12-23",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
-   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence,... - Moneycontrol.com"
-  },
-  {
-   "stock": "DCB Bank",
-   "cmp": 205.99,
-   "call": "BUY",
-   "targets": [
-    220.0
-   ],
-   "stop_loss": 199.0,
-   "period": "Short-term",
-   "broker": "Kotak Neo",
-   "date": "2026-12-23",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
-   "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence,... - Moneycontrol.com"
   }
  ]
 }
